@@ -1,0 +1,3481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Feliz cumpleaños, Gaby</title>
+  <meta name="description" content="Un regalo hecho con todo el corazón para Gaby." />
+
+  <!-- Tipografías románticas y limpias (Cormorant Garamond / Playfair Display + DM Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    /* =========================================================================
+       BLOQUE DE CONFIGURACIÓN CENTRALIZADA
+       =========================================================================
+       Aquí puedes editar fácilmente todos los textos, nombres, fechas, fotos,
+       canciones y mensajes de la página sin tocar el resto del código.
+       Nota: Si agregas fotos locales, colócalas en una carpeta (ej. "fotos/")
+       junto a este archivo y escribe la ruta en el campo "foto", por ejemplo:
+       foto: "./fotos/2-de-octubre.jpg"
+       ========================================================================= */
+    window.REGALO_CONFIG = {
+      // 1. DATOS GENERALES Y NOMBRES
+      general: {
+        tituloPestana: "Feliz cumpleaños, Gaby",
+        nombreDestinataria: "Gaby",       // Nombre de ella
+        nombreRemitente: "Yo",            // Tu nombre o cómo quieres aparecer en el juego (ej. "Yo" o tu nombre)
+        nombreGato: "Botas",              // Nombre de su futuro gato
+        fechaEspecial: "2 de octubre",    // Fecha significativa
+        carrera: "Química y Farmacia"
+      },
+
+      // 2. PORTADA (PANTALLA DE BIENVENIDA)
+      portada: {
+        etiquetaSuperior: "Para ti, en tu día",
+        titulo: "Feliz cumpleaños, Gaby",
+        subtitulo: "Hay algo que hice para ti",
+        textoBoton: "Abrir"
+      },
+
+      // 3. NUESTRA LÍNEA DEL TIEMPO
+      // Para agregar una foto a cualquier hito, coloca la ruta o URL dentro de foto: "..."
+      // Si dejas foto: "", el hito se mostrará elegante sin espacio vacío.
+      lineaTiempo: {
+        etiqueta: "Nuestra historia",
+        titulo: "Nuestra línea del tiempo",
+        subtitulo: "Cada instante que nos trajo hasta aquí",
+        hitos: [
+          {
+            simbolo: "01",
+            titulo: "Antes de todo",
+            descripcion: "Nuestros caminos ya estaban escritos, aunque todavía no lo sabíamos. La vida nos puso cerca para que algún día entendiéramos por qué.",
+            foto: "",
+            fotoAlt: "Antes de todo"
+          },
+          {
+            simbolo: "02",
+            titulo: "2 de octubre",
+            descripcion: "El día en que volvimos a encontrarnos. Agradezco a la vida y a Dios por ese día bendito. Ahí entendí que nada fue casualidad.",
+            foto: "",
+            fotoAlt: "Nuestro 2 de octubre"
+          },
+          {
+            simbolo: "03",
+            titulo: "Los días que siguieron",
+            descripcion: "Las conversaciones largas, las risas sin motivo y la tranquilidad de sentirme en casa contigo. Cada día me enamoré un poco más.",
+            foto: "",
+            fotoAlt: "Los días que siguieron"
+          },
+          {
+            simbolo: "04",
+            titulo: "Hoy",
+            descripcion: "Tu cumpleaños. Un día para celebrarte a ti, a la mujer que ilumina todo lo que toca.",
+            foto: "",
+            fotoAlt: "Tu cumpleaños"
+          },
+          {
+            simbolo: "05",
+            titulo: "Lo que viene",
+            descripcion: "Una vida por construir, con planes pequeños y sueños grandes. Y quiero vivirlos todos contigo.",
+            foto: "",
+            fotoAlt: "Nuestro futuro"
+          }
+        ]
+      },
+
+      // 4. NUESTRA PLAYLIST
+      // Los enlaces de Spotify y YouTube se generan automáticamente con título y artista.
+      // Si más adelante quieres poner un reproductor embebido directo, pega la URL de embed en "embedUrl"
+      // (ej. "https://open.spotify.com/embed/track/..." o "https://www.youtube.com/embed/...").
+      playlist: {
+        etiqueta: "Banda sonora",
+        titulo: "Nuestra playlist",
+        subtitulo: "Canciones que llevan tu nombre en cada nota",
+        canciones: [
+          {
+            titulo: "Por el resto de mi vida",
+            artista: "Andrés Cepeda",
+            frase: "Porque contigo no pienso en un momento, pienso en toda una vida.",
+            embedUrl: ""
+          },
+          {
+            titulo: "Little Things",
+            artista: "One Direction",
+            frase: "Por todas esas pequeñas cosas tuyas que me hacen quererte más.",
+            embedUrl: ""
+          },
+          {
+            titulo: "Runnin' Home to You",
+            artista: "Grant Gustin",
+            frase: "Sin importar qué pase en el día, mi lugar favorito al que volver eres tú.",
+            embedUrl: ""
+          },
+          {
+            titulo: "Lo mejor que hay en mi vida",
+            artista: "Andrés Cepeda",
+            frase: "Porque eres exactamente eso: lo mejor que me ha pasado.",
+            embedUrl: ""
+          },
+          {
+            titulo: "Lleno de ti",
+            artista: "Alejandro Palacio",
+            frase: "Así me siento cuando pienso en ti: con el corazón completamente lleno.",
+            embedUrl: ""
+          }
+        ]
+      },
+
+      // 5. JUEGO INTERACTIVO: "NUESTRA CASA"
+      juego: {
+        etiqueta: "Un lugar imaginado para nosotros",
+        titulo: "Nuestra casa",
+        subtitulo: "Recorre cada habitación, encuentra los 11 recuerdos escondidos y acaricia a Botas.",
+        instruccionesMovil: "Usa los controles o toca cualquier rincón de la casa para caminar hasta allí.",
+        instruccionesEscritorio: "Muévete con las flechas o WASD, explora con Espacio o toca los objetos.",
+        mensajeGato: "Botas, nuestro futuro gatito lleno de amor, dice que contigo en casa todo es mejor.",
+        mensajeAbrazo: "Contigo cerca, todo está en calma.",
+        mensajeFinal: "Gaby, esta casa todavía no existe, pero ya la imagino contigo en cada rincón. Gracias por ser mi hogar mucho antes de tener una. ¿Me dejas seguir construyendo esta historia a tu lado?",
+        tituloFinal: "Has encontrado cada rincón",
+        // Mensajes exactos de los 11 objetos coleccionables
+        objetos: [
+          {
+            id: "cocina",
+            habitacion: "Cocina",
+            nombre: "Cocina",
+            mensaje: "Cocinar contigo, aunque se queme algo, sería mi plan favorito."
+          },
+          {
+            id: "matraz",
+            habitacion: "Laboratorio",
+            nombre: "Matraz",
+            mensaje: "Entre tantas mezclas, la mejor reacción que conozco es la que pasa cuando estás cerca."
+          },
+          {
+            id: "tabla",
+            habitacion: "Laboratorio",
+            nombre: "Tabla periódica",
+            mensaje: "Descubrí un elemento nuevo: tu sonrisa. Propiedades: ilumina todo a su alrededor."
+          },
+          {
+            id: "microscopio",
+            habitacion: "Laboratorio",
+            nombre: "Microscopio",
+            mensaje: "Hasta en lo más pequeño encuentro razones para quererte."
+          },
+          {
+            id: "tocadiscos",
+            habitacion: "Sala",
+            nombre: "Tocadiscos",
+            mensaje: "Esta casa tiene banda sonora, y cada canción habla de ti."
+          },
+          {
+            id: "sofa",
+            habitacion: "Sala",
+            nombre: "Sofá",
+            mensaje: "Aquí te abrazaría hasta que se acabe el mundo."
+          },
+          {
+            id: "ventana",
+            habitacion: "Cuarto",
+            nombre: "Ventana",
+            mensaje: "Despertar a tu lado sería la mejor forma de empezar cada día."
+          },
+          {
+            id: "foto",
+            habitacion: "Cuarto",
+            nombre: "Foto en la pared",
+            mensaje: "Este lugar guarda todo lo que quiero recordar de ti."
+          },
+          {
+            id: "cama",
+            habitacion: "Cuarto",
+            nombre: "Cama",
+            mensaje: "Aquí te haré la media docena que tanto me pides."
+          },
+          {
+            id: "flores",
+            habitacion: "Balcón",
+            nombre: "Flores",
+            mensaje: "Las flores crecen donde las cuidan, igual que lo nuestro."
+          },
+          {
+            id: "estrellas",
+            habitacion: "Balcón",
+            nombre: "Estrellas",
+            mensaje: "Dios sabía lo que hacía el día que te cruzó en mi camino."
+          }
+        ],
+        // Colores de los personajes en el juego (puedes ajustarlos si quieres)
+        apariencia: {
+          gabyPelo: "#3D2622",
+          gabyRopa: "#D98A9C",
+          gabyPiel: "#F5CBB5",
+          yoPelo: "#2B2428",
+          yoRopa: "#7A6A9B",
+          yoPiel: "#EFC0A6",
+          gatoPrincipal: "#E5A55D", // Pelaje cálido de Botas
+          gatoManchas: "#FFF7EE"
+        }
+      },
+
+      // 6. CIERRE FINAL
+      cierre: {
+        frasePrincipal: "Eres lo mejor que me ha pasado, y esto apenas empieza.",
+        subtitulo: "Desde el 2 de octubre, y para todo lo que venga.",
+        textoBoton: "Volver al inicio"
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-cream: #fdf8f5;
+      --bg-blush: #f8ecef;
+      --bg-lavender: #f2eef9;
+      --paper: #fffdfb;
+      --rose: #c77688;
+      --rose-deep: #a55669;
+      --rose-soft: #e9c2cb;
+      --lavender: #8472a6;
+      --lavender-soft: #d6cceb;
+      --gold: #b89258;
+      --gold-soft: #e6d1ae;
+      --ink: #32242d;
+      --ink-soft: #5f4d57;
+      --ink-muted: #8a7580;
+      --border-soft: rgba(184, 146, 88, 0.24);
+      --shadow-card: 0 18px 45px rgba(74, 46, 61, 0.08);
+      --shadow-soft: 0 8px 24px rgba(74, 46, 61, 0.06);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+      --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+      --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg-cream) 0%, var(--bg-blush) 35%, var(--bg-lavender) 70%, var(--bg-cream) 100%);
+      overflow-x: hidden;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.is-locked {
+      overflow: hidden;
+      height: 100dvh;
+    }
+
+    /* Fondo de partículas suaves */
+    #bg-particles {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Contenedores y tipografía */
+    .container {
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 18px;
+      position: relative;
+      z-index: 2;
+    }
+
+    section {
+      position: relative;
+      z-index: 2;
+      padding: 64px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .section-tag svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 5.5vw, 2.75rem);
+      font-weight: 600;
+      line-height: 1.18;
+      color: var(--ink);
+      margin: 0 0 10px;
+    }
+
+    .section-subtitle {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: clamp(1.08rem, 3.2vw, 1.3rem);
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    /* Separador químico-romántico entre secciones */
+    .mol-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 8px auto 0;
+      max-width: 240px;
+      opacity: 0.78;
+    }
+
+    .mol-divider span {
+      height: 1px;
+      flex: 1;
+      background: linear-gradient(90deg, transparent, var(--gold-soft), transparent);
+    }
+
+    /* Animaciones de aparición en scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================================================
+       1. PORTADA
+       ========================================================================= */
+    .cover {
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 20px;
+      text-align: center;
+      position: relative;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(233, 194, 203, 0.42), transparent 52%),
+        radial-gradient(circle at 82% 76%, rgba(214, 204, 235, 0.45), transparent 55%),
+        radial-gradient(circle at 50% 50%, rgba(255, 253, 251, 0.92), rgba(253, 248, 245, 0.6));
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .cover-card {
+      width: 100%;
+      max-width: 480px;
+      padding: 44px 28px 40px;
+      border-radius: 30px;
+      background: rgba(255, 253, 251, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(184, 146, 88, 0.28);
+      box-shadow: 0 24px 60px rgba(88, 52, 70, 0.11);
+      position: relative;
+      animation: coverFloatIn 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes coverFloatIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .cover-emblem {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .cover-emblem svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .cover-orbit {
+      transform-origin: 46px 46px;
+      animation: gentleSpin 26s linear infinite;
+    }
+
+    @keyframes gentleSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .cover-tag {
+      font-size: 0.74rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .cover-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.15rem, 8vw, 3.1rem);
+      font-weight: 600;
+      line-height: 1.12;
+      color: var(--ink);
+      margin: 0 0 14px;
+    }
+
+    .cover-subtitle {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: clamp(1.2rem, 4vw, 1.42rem);
+      color: var(--ink-soft);
+      margin: 0 0 30px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 13px 34px;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--rose) 0%, #b4657b 55%, var(--lavender) 100%);
+      color: #fff;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      box-shadow: 0 12px 28px rgba(165, 86, 105, 0.28);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(165, 86, 105, 0.34);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .cover.is-opened .btn-open-wrap {
+      opacity: 0.85;
+    }
+
+    .scroll-cue {
+      margin-top: 22px;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      color: var(--ink-muted);
+      font-size: 0.82rem;
+      animation: bounceCue 2.2s ease-in-out infinite;
+    }
+
+    .cover.is-opened .scroll-cue {
+      display: inline-flex;
+    }
+
+    @keyframes bounceCue {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(5px); }
+    }
+
+    /* Contenido principal oculto hasta pulsar "Abrir" */
+    .main-story {
+      display: none;
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 1s ease, transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .main-story.is-revealed {
+      display: block;
+    }
+
+    .main-story.is-animated {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================================================
+       2. CARTA DE CUMPLEAÑOS
+       ========================================================================= */
+    .letter-paper {
+      background:
+        linear-gradient(180deg, rgba(255, 253, 251, 0.98) 0%, rgba(252, 246, 242, 0.96) 100%);
+      border: 1px solid var(--border-soft);
+      border-radius: 26px;
+      padding: clamp(28px, 6vw, 56px) clamp(22px, 5.5vw, 52px);
+      box-shadow: var(--shadow-card);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .letter-paper::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px solid rgba(184, 146, 88, 0.14);
+      border-radius: 18px;
+      pointer-events: none;
+    }
+
+    .letter-watermark {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 96px;
+      height: 96px;
+      opacity: 0.08;
+      pointer-events: none;
+      color: var(--rose-deep);
+    }
+
+    .letter-body {
+      position: relative;
+      z-index: 1;
+    }
+
+    .letter-paragraph {
+      font-family: var(--font-sans);
+      font-size: clamp(0.98rem, 2.7vw, 1.07rem);
+      line-height: 1.85;
+      color: var(--ink);
+      margin: 0 0 20px;
+      text-align: left;
+    }
+
+    .letter-paragraph:first-child {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 4.4vw, 1.85rem);
+      font-style: italic;
+      font-weight: 600;
+      color: var(--rose-deep);
+      margin-bottom: 24px;
+    }
+
+    .letter-paragraph:last-of-type {
+      font-family: var(--font-display);
+      font-size: clamp(1.22rem, 3.6vw, 1.45rem);
+      font-style: italic;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 0;
+    }
+
+    .letter-seal {
+      margin-top: 32px;
+      padding-top: 22px;
+      border-top: 1px dashed rgba(184, 146, 88, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .letter-signature {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--ink-soft);
+    }
+
+    .wax-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 30%, #dc98a6, var(--rose-deep));
+      box-shadow: 0 6px 16px rgba(165, 86, 105, 0.26);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff8f5;
+      flex-shrink: 0;
+    }
+
+    /* =========================================================================
+       3. NUESTRA LÍNEA DEL TIEMPO
+       ========================================================================= */
+    .timeline {
+      position: relative;
+      padding-left: 34px;
+      margin: 0 auto;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 10px;
+      bottom: 10px;
+      left: 14px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--rose-soft), var(--lavender-soft), var(--gold-soft));
+      border-radius: 999px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 26px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-node {
+      position: absolute;
+      left: -34px;
+      top: 18px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--paper);
+      border: 2px solid var(--rose);
+      box-shadow: 0 0 0 5px rgba(233, 194, 203, 0.26);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--rose-deep);
+    }
+
+    .timeline-card {
+      background: rgba(255, 253, 251, 0.92);
+      border: 1px solid var(--border-soft);
+      border-radius: 20px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .timeline-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .timeline-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.2rem, 3.6vw, 1.42rem);
+      font-weight: 600;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+
+    .timeline-desc {
+      font-size: 0.97rem;
+      line-height: 1.72;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    .timeline-photo {
+      margin-top: 14px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(184, 146, 88, 0.22);
+      background: var(--bg-blush);
+    }
+
+    .timeline-photo img {
+      display: block;
+      width: 100%;
+      max-height: 320px;
+      object-fit: cover;
+    }
+
+    @media (min-width: 720px) {
+      .timeline {
+        padding-left: 0;
+      }
+
+      .timeline::before {
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      .timeline-item {
+        width: 50%;
+        padding-right: 36px;
+        margin-bottom: 32px;
+      }
+
+      .timeline-item:nth-child(even) {
+        margin-left: 50%;
+        padding-right: 0;
+        padding-left: 36px;
+      }
+
+      .timeline-node {
+        left: auto;
+        right: -15px;
+      }
+
+      .timeline-item:nth-child(even) .timeline-node {
+        left: -15px;
+        right: auto;
+      }
+    }
+
+    /* =========================================================================
+       4. NUESTRA PLAYLIST
+       ========================================================================= */
+    .playlist-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .song-card {
+      background: rgba(255, 253, 251, 0.94);
+      border: 1px solid var(--border-soft);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .song-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .song-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .vinyl {
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at center, #fdf8f5 0 9px, var(--rose) 9px 19px, #2a2127 19px 21px, #3b3036 22px 26px, #231b20 27px 31px, #3b3036 32px 100%);
+      box-shadow: 0 8px 18px rgba(42, 33, 39, 0.2);
+      flex-shrink: 0;
+      position: relative;
+      transition: transform 0.5s ease;
+    }
+
+    .vinyl::after {
+      content: "";
+      position: absolute;
+      inset: 50%;
+      width: 5px;
+      height: 5px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .song-card:hover .vinyl {
+      animation: vinylSpin 4s linear infinite;
+    }
+
+    @keyframes vinylSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .song-meta {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .song-title {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 0 0 3px;
+    }
+
+    .song-artist {
+      font-size: 0.88rem;
+      color: var(--lavender);
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .song-phrase {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.1rem;
+      line-height: 1.5;
+      color: var(--ink-soft);
+      margin: 0;
+      padding-left: 12px;
+      border-left: 2px solid var(--rose-soft);
+    }
+
+    .song-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-listen {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex: 1 1 140px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn-spotify {
+      background: rgba(29, 185, 84, 0.1);
+      color: #167a3a;
+      border: 1px solid rgba(29, 185, 84, 0.28);
+    }
+
+    .btn-spotify:hover {
+      background: rgba(29, 185, 84, 0.17);
+      transform: translateY(-1px);
+    }
+
+    .btn-youtube {
+      background: rgba(205, 58, 74, 0.09);
+      color: #9e2736;
+      border: 1px solid rgba(205, 58, 74, 0.24);
+    }
+
+    .btn-youtube:hover {
+      background: rgba(205, 58, 74, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .song-embed {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+    }
+
+    .song-embed iframe {
+      display: block;
+      width: 100%;
+      height: 152px;
+      border: 0;
+    }
+
+    /* =========================================================================
+       5. JUEGO INTERACTIVO: "NUESTRA CASA"
+       ========================================================================= */
+    .game-shell {
+      background: rgba(255, 253, 251, 0.94);
+      border: 1px solid var(--border-soft);
+      border-radius: 26px;
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 640px) {
+      .game-shell {
+        padding: 22px;
+      }
+    }
+
+    .game-hud {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .hud-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .hud-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 38px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--bg-blush);
+      border: 1px solid rgba(199, 118, 136, 0.25);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .hud-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 40px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(132, 114, 166, 0.3);
+      background: var(--bg-lavender);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .hud-btn:hover {
+      background: #e5dcf5;
+    }
+
+    .hud-btn:active {
+      transform: scale(0.97);
+    }
+
+    .hud-btn.is-active {
+      background: linear-gradient(135deg, var(--rose), var(--lavender));
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .canvas-stage {
+      position: relative;
+      width: 100%;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(184, 146, 88, 0.28);
+      background: #2b2238;
+      touch-action: manipulation;
+      user-select: none;
+    }
+
+    #house-canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 760 / 520;
+      cursor: pointer;
+    }
+
+    /* Overlay del mensaje dentro o debajo del juego */
+    .game-dialog {
+      margin-top: 14px;
+      min-height: 82px;
+      border-radius: 18px;
+      padding: 15px 18px;
+      background: linear-gradient(135deg, rgba(248, 236, 239, 0.85), rgba(242, 238, 249, 0.85));
+      border: 1px solid rgba(184, 146, 88, 0.26);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      transition: opacity 0.25s ease;
+    }
+
+    .game-dialog-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .game-dialog-room {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--rose-deep);
+      margin-bottom: 4px;
+    }
+
+    .game-dialog-text {
+      margin: 0;
+      font-size: 0.96rem;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    .game-dialog-btn {
+      flex-shrink: 0;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(165, 86, 105, 0.35);
+      background: var(--paper);
+      color: var(--rose-deep);
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Controles táctiles / virtuales para móvil y botón de explorar */
+    .game-controls {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .joystick-area {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .virtual-joystick {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(242, 238, 249, 0.95), rgba(233, 194, 203, 0.45));
+      border: 2px solid rgba(184, 146, 88, 0.35);
+      position: relative;
+      touch-action: none;
+      flex-shrink: 0;
+      box-shadow: inset 0 4px 12px rgba(74, 46, 61, 0.08);
+    }
+
+    .joystick-arrows {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      color: var(--ink-muted);
+      opacity: 0.55;
+    }
+
+    .joystick-knob {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--rose), var(--lavender));
+      box-shadow: 0 6px 14px rgba(88, 52, 70, 0.26);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      transition: transform 0.08s ease-out;
+    }
+
+    .action-pad {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .btn-interact {
+      min-height: 48px;
+      padding: 10px 20px;
+      border-radius: 16px;
+      border: none;
+      background: linear-gradient(135deg, var(--rose), var(--lavender));
+      color: #fff;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(132, 114, 166, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      opacity: 0.55;
+      transition: opacity 0.2s ease, transform 0.15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn-interact.is-ready {
+      opacity: 1;
+      animation: pulseSoft 1.8s ease-in-out infinite;
+    }
+
+    @keyframes pulseSoft {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    .controls-hint {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      margin: 0;
+      text-align: right;
+    }
+
+    /* Checklist discreto de habitaciones para saber qué falta */
+    .collectibles-strip {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: center;
+    }
+
+    .collectible-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      background: rgba(248, 236, 239, 0.55);
+      color: var(--ink-muted);
+      border: 1px solid rgba(184, 146, 88, 0.18);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .collectible-chip.is-found {
+      background: rgba(233, 194, 203, 0.4);
+      color: var(--rose-deep);
+      border-color: rgba(199, 118, 136, 0.4);
+    }
+
+    /* Modal de Playlist desde el tocadiscos o Mensaje Final */
+    .game-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(40, 26, 35, 0.58);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .game-modal-backdrop.is-open {
+      display: flex;
+      animation: fadeBackdrop 0.35s ease;
+    }
+
+    @keyframes fadeBackdrop {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .game-modal {
+      width: 100%;
+      max-width: 480px;
+      background: var(--paper);
+      border-radius: 26px;
+      border: 1px solid rgba(184, 146, 88, 0.38);
+      padding: 32px 26px 28px;
+      box-shadow: 0 28px 70px rgba(32, 18, 28, 0.28);
+      text-align: center;
+      position: relative;
+      animation: modalPop 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes modalPop {
+      from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .game-modal-icon {
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(233, 194, 203, 0.45), rgba(214, 204, 235, 0.45));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--rose-deep);
+    }
+
+    .game-modal-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      color: var(--ink);
+      margin: 0 0 12px;
+    }
+
+    .game-modal-text {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      line-height: 1.65;
+      color: var(--ink-soft);
+      margin: 0 0 24px;
+    }
+
+    .modal-playlist-list {
+      text-align: left;
+      margin: 0 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 42dvh;
+      overflow-y: auto;
+    }
+
+    .modal-song-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--bg-cream);
+      border: 1px solid rgba(184, 146, 88, 0.2);
+    }
+
+    .modal-song-info {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .modal-song-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .modal-song-artist {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    .modal-song-links {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .mini-link {
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* =========================================================================
+       6. CIERRE
+       ========================================================================= */
+    .closing-section {
+      padding: 72px 0 88px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #closing-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .closing-card {
+      position: relative;
+      z-index: 2;
+      background: rgba(255, 253, 251, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--border-soft);
+      border-radius: 28px;
+      padding: clamp(34px, 7vw, 56px) 24px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .closing-quote {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 5.2vw, 2.35rem);
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+      margin: 0 0 14px;
+    }
+
+    .closing-date {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: clamp(1.15rem, 3.6vw, 1.4rem);
+      color: var(--rose-deep);
+      margin: 0 0 30px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 11px 26px;
+      border-radius: 999px;
+      border: 1px solid rgba(165, 86, 105, 0.36);
+      background: var(--paper);
+      color: var(--rose-deep);
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-blush);
+      transform: translateY(-2px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="is-locked">
+  <!-- Partículas suaves de fondo (pétalos y burbujas/átomos) -->
+  <canvas id="bg-particles" aria-hidden="true"></canvas>
+
+  <!-- =======================================================================
+       1. PORTADA
+       ======================================================================= -->
+  <header id="portada" class="cover">
+    <div class="cover-card">
+      <div class="cover-emblem" aria-hidden="true">
+        <svg viewBox="0 0 92 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Órbita molecular sutil -->
+          <g class="cover-orbit">
+            <ellipse cx="46" cy="46" rx="40" ry="18" transform="rotate(-24 46 46)" stroke="#B89258" stroke-width="1.2" stroke-opacity="0.55" />
+            <ellipse cx="46" cy="46" rx="40" ry="18" transform="rotate(36 46 46)" stroke="#C77688" stroke-width="1.2" stroke-opacity="0.45" />
+            <circle cx="79" cy="31" r="2.6" fill="#B89258" />
+            <circle cx="15" cy="63" r="2.4" fill="#8472A6" />
+          </g>
+          <!-- Matraz erlenmeyer delicado con flores/corazón -->
+          <path d="M39 24H53M41 24V35L28 59C26.3 62.1 28.5 66 32.1 66H59.9C63.5 66 65.7 62.1 64 59L51 35V24" stroke="#5F4D57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M32 54.5C37 52 42 56.5 46 54.5C50 52.5 55 55.5 60 54L62.5 58.8C63.6 61 62 63.6 59.5 63.6H32.5C30 63.6 28.4 61 29.5 58.8L32 54.5Z" fill="#E9C2CB" fill-opacity="0.82" />
+          <path d="M46 48.5C46 48.5 41.5 45.2 41.5 42.3C41.5 40.7 42.8 39.5 44.3 39.5C45.2 39.5 45.8 40 46 40.6C46.2 40 46.8 39.5 47.7 39.5C49.2 39.5 50.5 40.7 50.5 42.3C50.5 45.2 46 48.5 46 48.5Z" fill="#C77688" />
+          <circle cx="44" cy="30" r="1.6" fill="#B89258" />
+          <circle cx="49" cy="18" r="1.8" fill="#C77688" fill-opacity="0.7" />
+        </svg>
+      </div>
+      <div class="cover-tag" id="cover-tag">Para ti, en tu día</div>
+      <h1 class="cover-title" id="cover-title">Feliz cumpleaños, Gaby</h1>
+      <p class="cover-subtitle" id="cover-subtitle">Hay algo que hice para ti</p>
+      <div class="btn-open-wrap">
+        <button type="button" id="btn-abrir" class="btn-primary">
+          <span id="btn-abrir-text">Abrir</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M5 12l7 7 7-7" />
+          </svg>
+        </button>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Desliza hacia abajo</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-story" class="main-story">
+    <!-- =====================================================================
+         2. NUESTRA LÍNEA DEL TIEMPO
+         ===================================================================== -->
+    <section id="timeline-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="6" cy="6" r="2.5" />
+              <circle cx="18" cy="12" r="2.5" />
+              <circle cx="7" cy="18" r="2.5" />
+              <path d="M8.2 7.2l7.5 3.6M15.7 13.2L9.2 16.8" />
+            </svg>
+            <span id="timeline-tag">Nuestra historia</span>
+          </div>
+          <h2 class="section-title" id="timeline-title">Nuestra línea del tiempo</h2>
+          <p class="section-subtitle" id="timeline-subtitle">Cada instante que nos trajo hasta aquí</p>
+        </div>
+
+        <div id="timeline-list" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. NUESTRA PLAYLIST
+         ===================================================================== -->
+    <section id="playlist-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M9 18V5l12-2v13" />
+              <circle cx="6" cy="18" r="3" />
+              <circle cx="18" cy="16" r="3" />
+            </svg>
+            <span id="playlist-tag">Banda sonora</span>
+          </div>
+          <h2 class="section-title" id="playlist-title">Nuestra playlist</h2>
+          <p class="section-subtitle" id="playlist-subtitle">Canciones que llevan tu nombre en cada nota</p>
+        </div>
+
+        <div id="playlist-grid" class="playlist-grid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. JUEGO INTERACTIVO: "NUESTRA CASA"
+         ===================================================================== -->
+    <section id="juego-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5z" />
+            </svg>
+            <span id="juego-tag">Un lugar imaginado para nosotros</span>
+          </div>
+          <h2 class="section-title" id="juego-title">Nuestra casa</h2>
+          <p class="section-subtitle" id="juego-subtitle">
+            Recorre cada habitación, encuentra los 11 recuerdos escondidos y acaricia a Botas.
+          </p>
+        </div>
+
+        <div class="game-shell reveal">
+          <div class="game-hud">
+            <div class="hud-group">
+              <div class="hud-pill" id="hud-counter" aria-live="polite">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#C77688" aria-hidden="true">
+                  <path d="M12 21s-6.8-4.4-9-8.5C1.4 9.1 3.5 5.5 6.8 5.5c1.9 0 3.6 1 5.2 2.7 1.6-1.7 3.3-2.7 5.2-2.7 3.3 0 5.4 3.6 3.8 7-2.2 4.1-9 8.5-9 8.5z" />
+                </svg>
+                <span id="counter-text">0 de 11</span>
+              </div>
+
+              <button type="button" id="btn-final-message" class="hud-btn is-active" style="display:none">
+                <span>Mensaje final</span>
+              </button>
+
+              <button type="button" id="btn-switch-char" class="hud-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 3l4 4-4 4" />
+                  <path d="M20 7H4" />
+                  <path d="M8 21l-4-4 4-4" />
+                  <path d="M4 17h16" />
+                </svg>
+                <span id="active-char-label">Manejando a: Gaby</span>
+              </button>
+            </div>
+
+            <div class="hud-group">
+              <button type="button" id="btn-music-toggle" class="hud-btn" aria-pressed="false">
+                <svg id="icon-music-off" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M11 5L6 9H2v6h4l5 4V5z" />
+                  <line x1="23" y1="9" x2="17" y2="15" />
+                  <line x1="17" y1="9" x2="23" y2="15" />
+                </svg>
+                <svg id="icon-music-on" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
+                  <path d="M11 5L6 9H2v6h4l5 4V5z" />
+                  <path d="M15.5 8.5a5 5 0 0 1 0 7" />
+                  <path d="M19 5a10 10 0 0 1 0 14" />
+                </svg>
+                <span id="music-label">Música: Silencio</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="canvas-stage">
+            <canvas id="house-canvas" width="760" height="520"></canvas>
+          </div>
+
+          <!-- Cuadro de diálogo del juego -->
+          <div class="game-dialog" id="game-dialog" aria-live="polite">
+            <div class="game-dialog-content">
+              <span class="game-dialog-room" id="dialog-room">Bienvenidos</span>
+              <p class="game-dialog-text" id="dialog-text">
+                Camina por la casa para descubrir cada rincón. Toca un objeto o acércate y presiona Explorar.
+              </p>
+            </div>
+            <button type="button" id="dialog-extra-btn" class="game-dialog-btn" style="display:none">
+              Ver playlist
+            </button>
+          </div>
+
+          <!-- Controles táctiles y botón de interacción -->
+          <div class="game-controls">
+            <div class="joystick-area">
+              <div class="virtual-joystick" id="virtual-joystick" aria-label="Joystick para mover personaje">
+                <svg class="joystick-arrows" viewBox="0 0 112 112" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M56 12l-6 7M56 12l6 7" />
+                  <path d="M56 100l-6-7M56 100l6-7" />
+                  <path d="M12 56l7-6M12 56l7 6" />
+                  <path d="M100 56l-7-6M100 56l-7 6" />
+                </svg>
+                <div class="joystick-knob" id="joystick-knob"></div>
+              </div>
+            </div>
+
+            <div class="action-pad">
+              <button type="button" id="btn-interact" class="btn-interact" disabled>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l2.2 4.8L19 10l-4.8 2.2L12 17l-2.2-4.8L5 10l4.8-2.2L12 3z" />
+                </svg>
+                <span id="btn-interact-label">Explorar</span>
+              </button>
+              <p class="controls-hint" id="controls-hint">
+                Toca en la casa, usa el joystick o las teclas WASD / flechas.
+              </p>
+            </div>
+          </div>
+
+          <!-- Chips de progreso (también permiten caminar directo al tocarlos) -->
+          <div class="collectibles-strip" id="collectibles-strip"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. CIERRE
+         ===================================================================== -->
+    <section id="cierre-section" class="closing-section">
+      <canvas id="closing-canvas" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="closing-card reveal">
+          <div class="mol-divider" style="margin-bottom: 22px;" aria-hidden="true">
+            <span></span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#C77688">
+              <path d="M12 20.5s-6.8-4.4-9-8.5C1.4 8.7 3.5 5.2 6.8 5.2c1.9 0 3.6 1 5.2 2.7 1.6-1.7 3.3-2.7 5.2-2.7 3.3 0 5.4 3.5 3.8 6.8-2.2 4.1-9 8.5-9 8.5z" />
+            </svg>
+            <span></span>
+          </div>
+          <h2 class="closing-quote" id="closing-quote">
+            Eres lo mejor que me ha pasado, y esto apenas empieza.
+          </h2>
+          <p class="closing-date" id="closing-date">
+            Desde el 2 de octubre, y para todo lo que venga.
+          </p>
+          <button type="button" id="btn-back-top" class="btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5M5 12l7-7 7 7" />
+            </svg>
+            <span id="btn-back-top-text">Volver al inicio</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal reutilizable para mensaje final del juego o playlist del tocadiscos -->
+  <div id="game-modal-backdrop" class="game-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="game-modal">
+      <div class="game-modal-icon" id="modal-icon" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21s-6.8-4.4-9-8.5C1.4 9.1 3.5 5.5 6.8 5.5c1.9 0 3.6 1 5.2 2.7 1.6-1.7 3.3-2.7 5.2-2.7 3.3 0 5.4 3.6 3.8 7-2.2 4.1-9 8.5-9 8.5z" />
+        </svg>
+      </div>
+      <h3 class="game-modal-title" id="modal-title"></h3>
+      <p class="game-modal-text" id="modal-text"></p>
+      <div id="modal-playlist-container" class="modal-playlist-list" style="display:none"></div>
+      <button type="button" id="modal-close-btn" class="btn-primary">Seguir explorando</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const cfg = window.REGALO_CONFIG;
+
+      // -----------------------------------------------------------------------
+      // 0. UTILIDADES Y POBLADO INICIAL DESDE CONFIGURACIÓN
+      // -----------------------------------------------------------------------
+      document.title = cfg.general.tituloPestana;
+      document.getElementById("cover-tag").textContent = cfg.portada.etiquetaSuperior;
+      document.getElementById("cover-title").textContent = cfg.portada.titulo;
+      document.getElementById("cover-subtitle").textContent = cfg.portada.subtitulo;
+      document.getElementById("btn-abrir-text").textContent = cfg.portada.textoBoton;
+
+      // Línea del tiempo
+      document.getElementById("timeline-tag").textContent = cfg.lineaTiempo.etiqueta;
+      document.getElementById("timeline-title").textContent = cfg.lineaTiempo.titulo;
+      document.getElementById("timeline-subtitle").textContent = cfg.lineaTiempo.subtitulo;
+
+      const timelineList = document.getElementById("timeline-list");
+      cfg.lineaTiempo.hitos.forEach((hito, i) => {
+        const item = document.createElement("div");
+        item.className = "timeline-item reveal";
+
+        const node = document.createElement("div");
+        node.className = "timeline-node";
+        node.textContent = hito.simbolo || String(i + 1).padStart(2, "0");
+
+        const card = document.createElement("div");
+        card.className = "timeline-card";
+
+        const h3 = document.createElement("h3");
+        h3.className = "timeline-title";
+        h3.textContent = hito.titulo;
+
+        const desc = document.createElement("p");
+        desc.className = "timeline-desc";
+        desc.textContent = hito.descripcion;
+
+        card.appendChild(h3);
+        card.appendChild(desc);
+
+        if (hito.foto && hito.foto.trim() !== "") {
+          const photoWrap = document.createElement("div");
+          photoWrap.className = "timeline-photo";
+          const img = document.createElement("img");
+          img.src = hito.foto;
+          img.alt = hito.fotoAlt || hito.titulo;
+          img.loading = "lazy";
+          photoWrap.appendChild(img);
+          card.appendChild(photoWrap);
+        }
+
+        item.appendChild(node);
+        item.appendChild(card);
+        timelineList.appendChild(item);
+      });
+
+      // Playlist
+      document.getElementById("playlist-tag").textContent = cfg.playlist.etiqueta;
+      document.getElementById("playlist-title").textContent = cfg.playlist.titulo;
+      document.getElementById("playlist-subtitle").textContent = cfg.playlist.subtitulo;
+
+      function buildSpotifyUrl(song) {
+        return "https://open.spotify.com/search/" + encodeURIComponent(`${song.titulo} ${song.artista}`);
+      }
+
+      function buildYoutubeUrl(song) {
+        return "https://www.youtube.com/results?search_query=" + encodeURIComponent(`${song.titulo} ${song.artista}`);
+      }
+
+      const playlistGrid = document.getElementById("playlist-grid");
+      cfg.playlist.canciones.forEach((song) => {
+        const card = document.createElement("article");
+        card.className = "song-card reveal";
+
+        const top = document.createElement("div");
+        top.className = "song-top";
+
+        const vinyl = document.createElement("div");
+        vinyl.className = "vinyl";
+        vinyl.setAttribute("aria-hidden", "true");
+
+        const meta = document.createElement("div");
+        meta.className = "song-meta";
+
+        const title = document.createElement("h3");
+        title.className = "song-title";
+        title.textContent = song.titulo;
+
+        const artist = document.createElement("p");
+        artist.className = "song-artist";
+        artist.textContent = song.artista;
+
+        meta.appendChild(title);
+        meta.appendChild(artist);
+        top.appendChild(vinyl);
+        top.appendChild(meta);
+
+        const phrase = document.createElement("p");
+        phrase.className = "song-phrase";
+        phrase.textContent = song.frase;
+
+        const actions = document.createElement("div");
+        actions.className = "song-actions";
+
+        const spotifyBtn = document.createElement("a");
+        spotifyBtn.className = "btn-listen btn-spotify";
+        spotifyBtn.href = buildSpotifyUrl(song);
+        spotifyBtn.target = "_blank";
+        spotifyBtn.rel = "noopener noreferrer";
+        spotifyBtn.innerHTML = `
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.58 14.42a.62.62 0 0 1-.86.21c-2.36-1.44-5.32-1.77-8.82-.97a.62.62 0 0 1-.28-1.22c3.82-.87 7.1-.5 9.75 1.12.3.18.39.56.21.86zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.7-1.66-6.82-2.14-10.01-1.17a.78.78 0 0 1-.45-1.5c3.64-1.1 8.18-.57 11.27 1.33.37.23.48.71.26 1.08zm.1-2.83C14.66 8.95 9.32 8.77 6.23 9.71a.94.94 0 1 1-.54-1.8c3.54-1.07 9.44-.86 13.17 1.35a.94.94 0 0 1-.96 1.61z"/>
+          </svg>
+          <span>Escuchar en Spotify</span>
+        `;
+
+        const ytBtn = document.createElement("a");
+        ytBtn.className = "btn-listen btn-youtube";
+        ytBtn.href = buildYoutubeUrl(song);
+        ytBtn.target = "_blank";
+        ytBtn.rel = "noopener noreferrer";
+        ytBtn.innerHTML = `
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.6 28.6 0 0 0 2 12a28.6 28.6 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.6 28.6 0 0 0 22 12a28.6 28.6 0 0 0-.42-4.81zM10 15.1V8.9l5.35 3.1L10 15.1z"/>
+          </svg>
+          <span>Escuchar en YouTube</span>
+        `;
+
+        actions.appendChild(spotifyBtn);
+        actions.appendChild(ytBtn);
+
+        card.appendChild(top);
+        card.appendChild(phrase);
+        card.appendChild(actions);
+
+        if (song.embedUrl && song.embedUrl.trim() !== "") {
+          const embedWrap = document.createElement("div");
+          embedWrap.className = "song-embed";
+          const iframe = document.createElement("iframe");
+          iframe.src = song.embedUrl;
+          iframe.loading = "lazy";
+          iframe.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
+          iframe.title = `${song.titulo} - ${song.artista}`;
+          embedWrap.appendChild(iframe);
+          card.appendChild(embedWrap);
+        }
+
+        playlistGrid.appendChild(card);
+      });
+
+      // Textos del juego y cierre
+      document.getElementById("juego-tag").textContent = cfg.juego.etiqueta;
+      document.getElementById("juego-title").textContent = cfg.juego.titulo;
+      document.getElementById("juego-subtitle").textContent = cfg.juego.subtitulo;
+      document.getElementById("closing-quote").textContent = cfg.cierre.frasePrincipal;
+      document.getElementById("closing-date").textContent = cfg.cierre.subtitulo;
+      document.getElementById("btn-back-top-text").textContent = cfg.cierre.textoBoton;
+
+      const isTouch = "ontouchstart" in window || navigator.maxTouchPoints > 0;
+      document.getElementById("controls-hint").textContent = isTouch
+        ? cfg.juego.instruccionesMovil
+        : cfg.juego.instruccionesEscritorio;
+
+      // -----------------------------------------------------------------------
+      // 1. PARTÍCULAS SUAVES DE FONDO (PÉTALOS + BURBUJAS / ÁTOMOS)
+      // -----------------------------------------------------------------------
+      const bgCanvas = document.getElementById("bg-particles");
+      const bgCtx = bgCanvas.getContext("2d");
+      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let bgParticles = [];
+
+      function resizeBgCanvas() {
+        bgCanvas.width = window.innerWidth;
+        bgCanvas.height = window.innerHeight;
+      }
+
+      function initBgParticles() {
+        resizeBgCanvas();
+        const count = Math.min(28, Math.max(14, Math.floor(window.innerWidth / 45)));
+        bgParticles = [];
+        for (let i = 0; i < count; i++) {
+          bgParticles.push({
+            x: Math.random() * bgCanvas.width,
+            y: Math.random() * bgCanvas.height,
+            r: 3 + Math.random() * 5.5,
+            vy: -(0.18 + Math.random() * 0.35),
+            vx: (Math.random() - 0.5) * 0.25,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.012,
+            type: i % 3 === 0 ? "atom" : i % 2 === 0 ? "petal" : "bubble",
+            alpha: 0.22 + Math.random() * 0.28
+          });
+        }
+      }
+
+      function renderBgParticles() {
+        bgCtx.clearRect(0, 0, bgCanvas.width, bgCanvas.height);
+        for (const p of bgParticles) {
+          if (!prefersReducedMotion) {
+            p.y += p.vy;
+            p.x += p.vx + Math.sin(p.y * 0.01) * 0.15;
+            p.angle += p.spin;
+            if (p.y < -20) {
+              p.y = bgCanvas.height + 20;
+              p.x = Math.random() * bgCanvas.width;
+            }
+            if (p.x < -20) p.x = bgCanvas.width + 20;
+            if (p.x > bgCanvas.width + 20) p.x = -20;
+          }
+
+          bgCtx.save();
+          bgCtx.translate(p.x, p.y);
+          bgCtx.rotate(p.angle);
+          bgCtx.globalAlpha = p.alpha;
+
+          if (p.type === "petal") {
+            bgCtx.fillStyle = "#E5B2BE";
+            bgCtx.beginPath();
+            bgCtx.ellipse(0, 0, p.r * 1.25, p.r * 0.7, 0, 0, Math.PI * 2);
+            bgCtx.fill();
+          } else if (p.type === "atom") {
+            bgCtx.strokeStyle = "#B89258";
+            bgCtx.lineWidth = 1;
+            bgCtx.beginPath();
+            bgCtx.ellipse(0, 0, p.r * 1.5, p.r * 0.6, 0.5, 0, Math.PI * 2);
+            bgCtx.stroke();
+            bgCtx.beginPath();
+            bgCtx.ellipse(0, 0, p.r * 1.5, p.r * 0.6, -0.5, 0, Math.PI * 2);
+            bgCtx.stroke();
+            bgCtx.fillStyle = "#C77688";
+            bgCtx.beginPath();
+            bgCtx.arc(0, 0, 1.8, 0, Math.PI * 2);
+            bgCtx.fill();
+          } else {
+            bgCtx.strokeStyle = "#C6B6E2";
+            bgCtx.lineWidth = 1.1;
+            bgCtx.beginPath();
+            bgCtx.arc(0, 0, p.r, 0, Math.PI * 2);
+            bgCtx.stroke();
+            bgCtx.fillStyle = "rgba(255,255,255,0.45)";
+            bgCtx.beginPath();
+            bgCtx.arc(-p.r * 0.3, -p.r * 0.3, p.r * 0.25, 0, Math.PI * 2);
+            bgCtx.fill();
+          }
+          bgCtx.restore();
+        }
+        if (!prefersReducedMotion) {
+          requestAnimationFrame(renderBgParticles);
+        }
+      }
+
+      window.addEventListener("resize", resizeBgCanvas);
+      initBgParticles();
+      renderBgParticles();
+
+      // -----------------------------------------------------------------------
+      // 2. PORTADA Y REVELACIÓN DE SCROLL
+      // -----------------------------------------------------------------------
+      const coverEl = document.getElementById("portada");
+      const mainStory = document.getElementById("main-story");
+      const btnAbrir = document.getElementById("btn-abrir");
+      let isStoryOpened = false;
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.14, rootMargin: "0px 0px -30px 0px" }
+      );
+
+      function observeRevealElements() {
+        document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+      }
+
+      btnAbrir.addEventListener("click", () => {
+        if (!isStoryOpened) {
+          isStoryOpened = true;
+          document.body.classList.remove("is-locked");
+          coverEl.classList.add("is-opened");
+          mainStory.classList.add("is-revealed");
+          requestAnimationFrame(() => {
+            mainStory.classList.add("is-animated");
+            observeRevealElements();
+            resizeHouseCanvas();
+            initClosingParticles();
+            setTimeout(() => {
+              document.getElementById("timeline-section").scrollIntoView({ behavior: "smooth" });
+            }, 220);
+          });
+        } else {
+          document.getElementById("timeline-section").scrollIntoView({ behavior: "smooth" });
+        }
+      });
+
+      document.getElementById("btn-back-top").addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // -----------------------------------------------------------------------
+      // 3. MÚSICA AMBIENTAL SUAVE (WEB AUDIO API, SIN AUTOPLAY)
+      // -----------------------------------------------------------------------
+      let audioCtx = null;
+      let musicEnabled = false;
+      let musicTimer = null;
+      let melodyStep = 0;
+
+      // Dulce progresión en Fa mayor (cálida, tipo cajita musical / piano suave)
+      const melodyNotes = [
+        349.23, 440.0, 523.25, 659.25, 523.25, 440.0, // Fmaj7
+        293.66, 349.23, 440.0, 523.25, 440.0, 349.23, // Dm7
+        233.08, 293.66, 349.23, 440.0, 349.23, 293.66, // Bbmaj7
+        261.63, 329.63, 392.0, 523.25, 392.0, 329.63  // C6
+      ];
+
+      function playSoftTone(freq, duration = 0.85, gainMax = 0.045) {
+        if (!audioCtx || !musicEnabled) return;
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const overtone = audioCtx.createOscillator();
+        const filter = audioCtx.createBiquadFilter();
+        const gain = audioCtx.createGain();
+
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(freq, now);
+        overtone.type = "triangle";
+        overtone.frequency.setValueAtTime(freq * 2, now);
+
+        const overGain = audioCtx.createGain();
+        overGain.gain.setValueAtTime(0.14, now);
+
+        filter.type = "lowpass";
+        filter.frequency.setValueAtTime(1400, now);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(gainMax, now + 0.05);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+        osc.connect(filter);
+        overtone.connect(overGain);
+        overGain.connect(filter);
+        filter.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start(now);
+        overtone.start(now);
+        osc.stop(now + duration + 0.05);
+        overtone.stop(now + duration + 0.05);
+      }
+
+      function playCollectChime() {
+        if (!audioCtx || !musicEnabled) return;
+        playSoftTone(587.33, 0.35, 0.055);
+        setTimeout(() => playSoftTone(783.99, 0.55, 0.05), 110);
+      }
+
+      function startMusicLoop() {
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AudioContextClass();
+        }
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+        if (musicTimer) clearInterval(musicTimer);
+        playSoftTone(melodyNotes[melodyStep % melodyNotes.length], 1.1, 0.042);
+        melodyStep++;
+        musicTimer = setInterval(() => {
+          if (!musicEnabled) return;
+          playSoftTone(melodyNotes[melodyStep % melodyNotes.length], 1.1, 0.042);
+          melodyStep++;
+        }, 560);
+      }
+
+      function stopMusicLoop() {
+        if (musicTimer) {
+          clearInterval(musicTimer);
+          musicTimer = null;
+        }
+      }
+
+      const btnMusic = document.getElementById("btn-music-toggle");
+      const iconMusicOn = document.getElementById("icon-music-on");
+      const iconMusicOff = document.getElementById("icon-music-off");
+      const musicLabel = document.getElementById("music-label");
+
+      btnMusic.addEventListener("click", () => {
+        musicEnabled = !musicEnabled;
+        btnMusic.setAttribute("aria-pressed", String(musicEnabled));
+        btnMusic.classList.toggle("is-active", musicEnabled);
+        iconMusicOn.style.display = musicEnabled ? "inline" : "none";
+        iconMusicOff.style.display = musicEnabled ? "none" : "inline";
+        musicLabel.textContent = musicEnabled ? "Música: Encendida" : "Música: Silencio";
+        if (musicEnabled) {
+          startMusicLoop();
+        } else {
+          stopMusicLoop();
+        }
+      });
+
+      // -----------------------------------------------------------------------
+      // 4. MINI JUEGO INTERACTIVO: "NUESTRA CASA"
+      // -----------------------------------------------------------------------
+      const canvas = document.getElementById("house-canvas");
+      const ctx = canvas.getContext("2d");
+
+      const LOGICAL_W = 760;
+      const LOGICAL_H = 520;
+      const FLOOR_Y = [458, 298]; // [Planta baja, Planta alta]
+      const FLOOR_MIN_X = [46, 46];
+      const FLOOR_MAX_X = [600, 712];
+      const STAIR_BASE_X = 242;
+      const STAIR_TOP_X = 302;
+
+      function resizeHouseCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = LOGICAL_W * dpr;
+        canvas.height = LOGICAL_H * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resizeHouseCanvas();
+      window.addEventListener("resize", resizeHouseCanvas);
+
+      // Posiciones exactas de los 11 objetos en el corte transversal de la casa
+      const objectCoords = {
+        cocina:      { floor: 0, x: 122, y: 422, iconType: "pot" },
+        tocadiscos:  { floor: 0, x: 392, y: 422, iconType: "vinyl" },
+        sofa:        { floor: 0, x: 515, y: 424, iconType: "sofa" },
+        ventana:     { floor: 1, x: 76,  y: 236, iconType: "window" },
+        foto:        { floor: 1, x: 140, y: 236, iconType: "frame" },
+        cama:        { floor: 1, x: 208, y: 266, iconType: "bed" },
+        matraz:      { floor: 1, x: 378, y: 256, iconType: "flask" },
+        tabla:       { floor: 1, x: 455, y: 230, iconType: "table" },
+        microscopio: { floor: 1, x: 534, y: 256, iconType: "scope" },
+        flores:      { floor: 1, x: 632, y: 266, iconType: "flowers" },
+        estrellas:   { floor: 1, x: 690, y: 215, iconType: "stars" }
+      };
+
+      const collectibles = cfg.juego.objetos.map((obj) => ({
+        ...obj,
+        ...objectCoords[obj.id],
+        found: false
+      }));
+
+      // Personajes
+      const chars = {
+        gaby: {
+          id: "gaby",
+          name: cfg.general.nombreDestinataria,
+          floor: 0,
+          x: 345,
+          y: FLOOR_Y[0],
+          dir: 1,
+          walkPhase: 0,
+          moving: false,
+          onStairs: false,
+          stairProgress: 0,
+          targetPoint: null
+        },
+        yo: {
+          id: "yo",
+          name: cfg.general.nombreRemitente,
+          floor: 0,
+          x: 310,
+          y: FLOOR_Y[0],
+          dir: 1,
+          walkPhase: 0,
+          moving: false,
+          onStairs: false,
+          stairProgress: 0,
+          targetPoint: null
+        }
+      };
+
+      let activeCharKey = "gaby";
+      let hugCooldown = 0;
+      let hugBubbleTimer = 0;
+      let wasSeparated = false;
+      let finalUnlocked = false;
+      let gameTime = 0;
+      let floatingEffects = []; // corazones, notas, chispas
+      let pendingTapInteract = null;
+
+      // Botas (nuestro futuro gato lleno de amor)
+      const botas = {
+        floor: 0,
+        x: 455,
+        y: FLOOR_Y[0],
+        dir: -1,
+        targetX: 370,
+        waitTimer: 90,
+        stretchTimer: 0,
+        onStairs: false,
+        stairProgress: 0,
+        wantFloor: 0
+      };
+
+      // Estrellas decorativas del cielo nocturno
+      const skyStars = Array.from({ length: 34 }, (_, i) => ({
+        x: 18 + ((i * 73) % 724),
+        y: 12 + ((i * 37) % 135),
+        size: 1 + (i % 3) * 0.75,
+        phase: i * 0.9
+      }));
+
+      // Entrada de teclado y joystick
+      const keys = { left: false, right: false, up: false, down: false };
+      let joyVec = { x: 0, y: 0 };
+
+      window.addEventListener("keydown", (e) => {
+        if (!isStoryOpened) return;
+        const tag = document.activeElement && document.activeElement.tagName;
+        if (tag === "INPUT" || tag === "TEXTAREA") return;
+        const k = e.key.toLowerCase();
+        if (k === "arrowleft" || k === "a") { keys.left = true; gameFocused = true; cancelAutoWalk(); }
+        if (k === "arrowright" || k === "d") { keys.right = true; gameFocused = true; cancelAutoWalk(); }
+        if (k === "arrowup" || k === "w") { keys.up = true; gameFocused = true; cancelAutoWalk(); }
+        if (k === "arrowdown" || k === "s") { keys.down = true; gameFocused = true; cancelAutoWalk(); }
+      });
+
+      window.addEventListener("keyup", (e) => {
+        const k = e.key.toLowerCase();
+        if (k === "arrowleft" || k === "a") keys.left = false;
+        if (k === "arrowright" || k === "d") keys.right = false;
+        if (k === "arrowup" || k === "w") keys.up = false;
+        if (k === "arrowdown" || k === "s") keys.down = false;
+      });
+
+      // Permitir Espacio / E para explorar cuando el usuario interactuó con el juego
+      let gameFocused = false;
+      canvas.addEventListener("pointerdown", () => { gameFocused = true; });
+      window.addEventListener("keydown", (e) => {
+        if (!isStoryOpened || !gameFocused) return;
+        const tag = document.activeElement && document.activeElement.tagName;
+        if (tag === "BUTTON" || tag === "A") return;
+        if (e.key === " " || e.key.toLowerCase() === "e") {
+          e.preventDefault();
+          triggerNearestInteraction();
+        }
+      });
+
+      function cancelAutoWalk() {
+        chars[activeCharKey].targetPoint = null;
+        pendingTapInteract = null;
+      }
+
+      // Joystick virtual
+      const joyBase = document.getElementById("virtual-joystick");
+      const joyKnob = document.getElementById("joystick-knob");
+      let joyPointerId = null;
+
+      function updateJoystick(clientX, clientY) {
+        const rect = joyBase.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        const maxR = rect.width * 0.34;
+        let dx = clientX - cx;
+        let dy = clientY - cy;
+        const dist = Math.hypot(dx, dy);
+        if (dist > maxR) {
+          dx = (dx / dist) * maxR;
+          dy = (dy / dist) * maxR;
+        }
+        joyKnob.style.transform = `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px))`;
+        joyVec.x = Math.abs(dx) > 6 ? dx / maxR : 0;
+        joyVec.y = Math.abs(dy) > 10 ? dy / maxR : 0;
+        if (joyVec.x !== 0 || joyVec.y !== 0) cancelAutoWalk();
+      }
+
+      function resetJoystick() {
+        joyPointerId = null;
+        joyVec.x = 0;
+        joyVec.y = 0;
+        joyKnob.style.transform = "translate(-50%, -50%)";
+      }
+
+      joyBase.addEventListener("pointerdown", (e) => {
+        e.preventDefault();
+        gameFocused = true;
+        joyPointerId = e.pointerId;
+        joyBase.setPointerCapture(e.pointerId);
+        updateJoystick(e.clientX, e.clientY);
+      });
+
+      joyBase.addEventListener("pointermove", (e) => {
+        if (e.pointerId === joyPointerId) {
+          updateJoystick(e.clientX, e.clientY);
+        }
+      });
+
+      joyBase.addEventListener("pointerup", (e) => {
+        if (e.pointerId === joyPointerId) resetJoystick();
+      });
+      joyBase.addEventListener("pointercancel", resetJoystick);
+
+      // Botón cambiar personaje
+      const btnSwitchChar = document.getElementById("btn-switch-char");
+      const activeCharLabel = document.getElementById("active-char-label");
+      btnSwitchChar.addEventListener("click", () => {
+        cancelAutoWalk();
+        activeCharKey = activeCharKey === "gaby" ? "yo" : "gaby";
+        activeCharLabel.textContent = `Manejando a: ${chars[activeCharKey].name}`;
+      });
+
+      // Toque directo en el canvas para caminar hacia un punto / objeto / Botas
+      canvas.addEventListener("click", (e) => {
+        const rect = canvas.getBoundingClientRect();
+        const sx = ((e.clientX - rect.left) / rect.width) * LOGICAL_W;
+        const sy = ((e.clientY - rect.top) / rect.height) * LOGICAL_H;
+
+        // Verificar si tocó a Botas
+        if (Math.hypot(sx - botas.x, sy - (botas.y - 16)) < 34) {
+          chars[activeCharKey].targetPoint = {
+            floor: botas.floor,
+            x: Math.max(FLOOR_MIN_X[botas.floor], Math.min(FLOOR_MAX_X[botas.floor], botas.x))
+          };
+          pendingTapInteract = { type: "cat" };
+          return;
+        }
+
+        // Verificar si tocó algún objeto interactivo
+        let tappedObj = null;
+        let minObjDist = 42;
+        for (const obj of collectibles) {
+          const d = Math.hypot(sx - obj.x, sy - obj.y);
+          if (d < minObjDist) {
+            minObjDist = d;
+            tappedObj = obj;
+          }
+        }
+
+        if (tappedObj) {
+          chars[activeCharKey].targetPoint = {
+            floor: tappedObj.floor,
+            x: tappedObj.x
+          };
+          pendingTapInteract = { type: "object", obj: tappedObj };
+          return;
+        }
+
+        // Si tocó cualquier punto dentro de la casa, caminar allí
+        const targetFloor = sy < 306 ? 1 : 0;
+        const clampedX = Math.max(FLOOR_MIN_X[targetFloor], Math.min(FLOOR_MAX_X[targetFloor], sx));
+        chars[activeCharKey].targetPoint = { floor: targetFloor, x: clampedX };
+        pendingTapInteract = null;
+      });
+
+      // Chips de recuerdos (sirven como guía y acceso rápido para caminar allí)
+      const strip = document.getElementById("collectibles-strip");
+      function renderCollectibleChips() {
+        strip.innerHTML = "";
+        collectibles.forEach((obj) => {
+          const chip = document.createElement("button");
+          chip.type = "button";
+          chip.className = "collectible-chip" + (obj.found ? " is-found" : "");
+          chip.innerHTML = `
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="${obj.found ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M12 20.5s-6.8-4.4-9-8.5C1.4 8.7 3.5 5.2 6.8 5.2c1.9 0 3.6 1 5.2 2.7 1.6-1.7 3.3-2.7 5.2-2.7 3.3 0 5.4 3.5 3.8 6.8-2.2 4.1-9 8.5-9 8.5z"/>
+            </svg>
+            <span>${obj.nombre}</span>
+          `;
+          chip.addEventListener("click", () => {
+            chars[activeCharKey].targetPoint = { floor: obj.floor, x: obj.x };
+            pendingTapInteract = { type: "object", obj };
+          });
+          strip.appendChild(chip);
+        });
+      }
+      renderCollectibleChips();
+
+      // Interacciones y diálogos
+      const dialogRoom = document.getElementById("dialog-room");
+      const dialogText = document.getElementById("dialog-text");
+      const dialogExtraBtn = document.getElementById("dialog-extra-btn");
+      const counterText = document.getElementById("counter-text");
+      counterText.textContent = `0 de ${collectibles.length}`;
+      const btnFinalMessage = document.getElementById("btn-final-message");
+      const btnInteract = document.getElementById("btn-interact");
+      const btnInteractLabel = document.getElementById("btn-interact-label");
+
+      const modalBackdrop = document.getElementById("game-modal-backdrop");
+      const modalTitle = document.getElementById("modal-title");
+      const modalText = document.getElementById("modal-text");
+      const modalPlaylist = document.getElementById("modal-playlist-container");
+      const modalCloseBtn = document.getElementById("modal-close-btn");
+
+      function showPlaylistModal() {
+        modalTitle.textContent = cfg.playlist.titulo;
+        modalText.textContent = "Esta casa tiene banda sonora, y cada canción habla de ti.";
+        modalPlaylist.innerHTML = "";
+        modalPlaylist.style.display = "flex";
+        cfg.playlist.canciones.forEach((song) => {
+          const row = document.createElement("div");
+          row.className = "modal-song-row";
+          row.innerHTML = `
+            <div class="modal-song-info">
+              <p class="modal-song-name">${song.titulo}</p>
+              <p class="modal-song-artist">${song.artista}</p>
+            </div>
+            <div class="modal-song-links">
+              <a class="mini-link btn-spotify" href="${buildSpotifyUrl(song)}" target="_blank" rel="noopener noreferrer">Spotify</a>
+              <a class="mini-link btn-youtube" href="${buildYoutubeUrl(song)}" target="_blank" rel="noopener noreferrer">YouTube</a>
+            </div>
+          `;
+          modalPlaylist.appendChild(row);
+        });
+        modalCloseBtn.textContent = "Volver a la casa";
+        modalBackdrop.classList.add("is-open");
+      }
+
+      function showFinalModal() {
+        modalTitle.textContent = cfg.juego.tituloFinal;
+        modalText.textContent = cfg.juego.mensajeFinal;
+        modalPlaylist.style.display = "none";
+        modalCloseBtn.textContent = "Seguir explorando";
+        modalBackdrop.classList.add("is-open");
+      }
+
+      modalCloseBtn.addEventListener("click", () => {
+        modalBackdrop.classList.remove("is-open");
+      });
+      modalBackdrop.addEventListener("click", (e) => {
+        if (e.target === modalBackdrop) modalBackdrop.classList.remove("is-open");
+      });
+
+      dialogExtraBtn.addEventListener("click", showPlaylistModal);
+      btnFinalMessage.addEventListener("click", showFinalModal);
+
+      function spawnBurst(x, y, type, count = 7) {
+        for (let i = 0; i < count; i++) {
+          floatingEffects.push({
+            x: x + (Math.random() - 0.5) * 26,
+            y: y - 16 + (Math.random() - 0.5) * 14,
+            vx: (Math.random() - 0.5) * 1.1,
+            vy: -(0.7 + Math.random() * 0.9),
+            life: 1,
+            type
+          });
+        }
+      }
+
+      function interactWithObject(obj) {
+        dialogRoom.textContent = `${obj.habitacion} — ${obj.nombre}`;
+        dialogText.textContent = obj.mensaje;
+
+        if (obj.id === "tocadiscos") {
+          dialogExtraBtn.style.display = "inline-flex";
+          spawnBurst(obj.x, obj.y - 12, "note", 6);
+        } else {
+          dialogExtraBtn.style.display = "none";
+          spawnBurst(obj.x, obj.y - 12, "heart", 6);
+        }
+
+        if (!obj.found) {
+          obj.found = true;
+          playCollectChime();
+          const foundCount = collectibles.filter((o) => o.found).length;
+          counterText.textContent = `${foundCount} de ${collectibles.length}`;
+          renderCollectibleChips();
+
+          if (foundCount === collectibles.length && !finalUnlocked) {
+            finalUnlocked = true;
+            btnFinalMessage.style.display = "inline-flex";
+            setTimeout(() => {
+              spawnBurst(chars[activeCharKey].x, chars[activeCharKey].y - 30, "heart", 16);
+              showFinalModal();
+            }, 950);
+          }
+        }
+      }
+
+      function interactWithBotas() {
+        botas.stretchTimer = 110;
+        dialogRoom.textContent = cfg.general.nombreGato;
+        dialogText.textContent = cfg.juego.mensajeGato;
+        dialogExtraBtn.style.display = "none";
+        spawnBurst(botas.x, botas.y - 12, "heart", 5);
+        spawnBurst(botas.x, botas.y - 18, "note", 3);
+        if (audioCtx && musicEnabled) {
+          playSoftTone(523.25, 0.35, 0.04);
+        }
+      }
+
+      function getNearestInteractable() {
+        const active = chars[activeCharKey];
+        if (active.onStairs) return null;
+
+        if (botas.floor === active.floor && !botas.onStairs && Math.abs(active.x - botas.x) < 42) {
+          return { type: "cat", label: `Acariciar a ${cfg.general.nombreGato}` };
+        }
+
+        let best = null;
+        let bestDist = 42;
+        for (const obj of collectibles) {
+          if (obj.floor === active.floor) {
+            const d = Math.abs(active.x - obj.x);
+            if (d < bestDist) {
+              bestDist = d;
+              best = obj;
+            }
+          }
+        }
+        if (best) {
+          return { type: "object", obj: best, label: `Explorar: ${best.nombre}` };
+        }
+        return null;
+      }
+
+      function triggerNearestInteraction() {
+        const target = getNearestInteractable();
+        if (!target) return;
+        if (target.type === "cat") {
+          interactWithBotas();
+        } else {
+          interactWithObject(target.obj);
+        }
+      }
+
+      btnInteract.addEventListener("click", triggerNearestInteraction);
+
+      // Lógica de movimiento en pisos y escaleras
+      function moveCharacterTowards(char, targetFloor, targetX, speed) {
+        if (char.onStairs) {
+          const dirToTarget = targetFloor > 0 ? 1 : -1;
+          char.stairProgress += dirToTarget * 0.026;
+          char.moving = true;
+          char.dir = dirToTarget > 0 ? 1 : -1;
+          if (char.stairProgress >= 1) {
+            char.stairProgress = 1;
+            char.onStairs = false;
+            char.floor = 1;
+            char.x = STAIR_TOP_X;
+            char.y = FLOOR_Y[1];
+          } else if (char.stairProgress <= 0) {
+            char.stairProgress = 0;
+            char.onStairs = false;
+            char.floor = 0;
+            char.x = STAIR_BASE_X;
+            char.y = FLOOR_Y[0];
+          } else {
+            char.x = STAIR_BASE_X + (STAIR_TOP_X - STAIR_BASE_X) * char.stairProgress;
+            char.y = FLOOR_Y[0] + (FLOOR_Y[1] - FLOOR_Y[0]) * char.stairProgress;
+          }
+          return false;
+        }
+
+        if (char.floor !== targetFloor) {
+          const entryX = char.floor === 0 ? STAIR_BASE_X : STAIR_TOP_X;
+          const dx = entryX - char.x;
+          if (Math.abs(dx) > 4) {
+            char.x += Math.sign(dx) * Math.min(speed, Math.abs(dx));
+            char.dir = Math.sign(dx);
+            char.moving = true;
+            return false;
+          } else {
+            char.x = entryX;
+            char.onStairs = true;
+            char.stairProgress = char.floor === 0 ? 0 : 1;
+            return false;
+          }
+        }
+
+        const dx = targetX - char.x;
+        if (Math.abs(dx) > 3.5) {
+          char.x += Math.sign(dx) * Math.min(speed, Math.abs(dx));
+          char.dir = Math.sign(dx);
+          char.moving = true;
+          return false;
+        } else {
+          char.x = targetX;
+          char.moving = false;
+          return true;
+        }
+      }
+
+      function updateActiveCharacter() {
+        const active = chars[activeCharKey];
+        const speed = 2.45;
+        let moveX = 0;
+        let moveY = 0;
+
+        if (keys.left) moveX -= 1;
+        if (keys.right) moveX += 1;
+        if (keys.up) moveY -= 1;
+        if (keys.down) moveY += 1;
+
+        if (joyVec.x !== 0 || joyVec.y !== 0) {
+          moveX = joyVec.x;
+          moveY = joyVec.y;
+        }
+
+        // Control manual
+        if (Math.abs(moveX) > 0.1 || Math.abs(moveY) > 0.1) {
+          if (active.onStairs) {
+            let climb = 0;
+            if (moveY < -0.25 || moveX > 0.35) climb = 1;
+            else if (moveY > 0.25 || moveX < -0.35) climb = -1;
+            if (climb !== 0) {
+              active.stairProgress += climb * 0.025;
+              active.moving = true;
+              active.dir = climb > 0 ? 1 : -1;
+              if (active.stairProgress >= 1) {
+                active.stairProgress = 1;
+                active.onStairs = false;
+                active.floor = 1;
+                active.x = STAIR_TOP_X;
+                active.y = FLOOR_Y[1];
+              } else if (active.stairProgress <= 0) {
+                active.stairProgress = 0;
+                active.onStairs = false;
+                active.floor = 0;
+                active.x = STAIR_BASE_X;
+                active.y = FLOOR_Y[0];
+              } else {
+                active.x = STAIR_BASE_X + (STAIR_TOP_X - STAIR_BASE_X) * active.stairProgress;
+                active.y = FLOOR_Y[0] + (FLOOR_Y[1] - FLOOR_Y[0]) * active.stairProgress;
+              }
+            } else {
+              active.moving = false;
+            }
+          } else {
+            // Verificar si quiere subir o bajar escaleras
+            if (active.floor === 0 && moveY < -0.45 && Math.abs(active.x - STAIR_BASE_X) < 34) {
+              active.x = STAIR_BASE_X;
+              active.onStairs = true;
+              active.stairProgress = 0;
+            } else if (active.floor === 1 && moveY > 0.45 && Math.abs(active.x - STAIR_TOP_X) < 34) {
+              active.x = STAIR_TOP_X;
+              active.onStairs = true;
+              active.stairProgress = 1;
+            } else if (Math.abs(moveX) > 0.12) {
+              active.x += moveX * speed;
+              active.x = Math.max(FLOOR_MIN_X[active.floor], Math.min(FLOOR_MAX_X[active.floor], active.x));
+              active.y = FLOOR_Y[active.floor];
+              active.dir = moveX > 0 ? 1 : -1;
+              active.moving = true;
+            } else {
+              active.moving = false;
+            }
+          }
+        } else if (active.targetPoint) {
+          const arrived = moveCharacterTowards(active, active.targetPoint.floor, active.targetPoint.x, speed);
+          if (arrived) {
+            active.targetPoint = null;
+            if (pendingTapInteract) {
+              if (pendingTapInteract.type === "cat") {
+                interactWithBotas();
+              } else if (pendingTapInteract.type === "object") {
+                interactWithObject(pendingTapInteract.obj);
+              }
+              pendingTapInteract = null;
+            }
+          }
+        } else {
+          active.moving = false;
+        }
+
+        if (active.moving) active.walkPhase += 0.22;
+      }
+
+      function updateFollower() {
+        const active = chars[activeCharKey];
+        const follower = chars[activeCharKey === "gaby" ? "yo" : "gaby"];
+
+        const offset = active.dir * -32;
+        const desiredX = Math.max(
+          FLOOR_MIN_X[active.floor],
+          Math.min(FLOOR_MAX_X[active.floor], active.x + offset)
+        );
+
+        const distOnSameFloor = active.floor === follower.floor && !active.onStairs && !follower.onStairs
+          ? Math.abs(active.x - follower.x)
+          : 999;
+
+        if (distOnSameFloor > 75) {
+          wasSeparated = true;
+        }
+
+        if (active.onStairs) {
+          follower.moving = false;
+        } else if (follower.floor !== active.floor || Math.abs(follower.x - desiredX) > 6) {
+          moveCharacterTowards(follower, active.floor, desiredX, 2.05);
+        } else {
+          follower.moving = false;
+          follower.dir = active.x >= follower.x ? 1 : -1;
+        }
+
+        if (follower.moving) follower.walkPhase += 0.2;
+
+        // Animación tierna cuando se acercan
+        if (hugCooldown > 0) hugCooldown--;
+        if (hugBubbleTimer > 0) hugBubbleTimer--;
+
+        if (
+          !active.onStairs &&
+          !follower.onStairs &&
+          active.floor === follower.floor &&
+          Math.abs(active.x - follower.x) < 40 &&
+          !active.moving &&
+          !follower.moving &&
+          wasSeparated &&
+          hugCooldown === 0
+        ) {
+          wasSeparated = false;
+          hugCooldown = 260;
+          hugBubbleTimer = 115;
+          spawnBurst((active.x + follower.x) / 2, active.y - 36, "heart", 5);
+        }
+      }
+
+      function updateBotas() {
+        if (botas.stretchTimer > 0) {
+          botas.stretchTimer--;
+          return;
+        }
+        if (botas.waitTimer > 0) {
+          botas.waitTimer--;
+          return;
+        }
+
+        if (botas.onStairs) {
+          const dirTo = botas.wantFloor > 0 ? 1 : -1;
+          botas.stairProgress += dirTo * 0.015;
+          botas.dir = dirTo;
+          if (botas.stairProgress >= 1) {
+            botas.stairProgress = 1;
+            botas.onStairs = false;
+            botas.floor = 1;
+            botas.x = STAIR_TOP_X;
+            botas.y = FLOOR_Y[1];
+          } else if (botas.stairProgress <= 0) {
+            botas.stairProgress = 0;
+            botas.onStairs = false;
+            botas.floor = 0;
+            botas.x = STAIR_BASE_X;
+            botas.y = FLOOR_Y[0];
+          } else {
+            botas.x = STAIR_BASE_X + (STAIR_TOP_X - STAIR_BASE_X) * botas.stairProgress;
+            botas.y = FLOOR_Y[0] + (FLOOR_Y[1] - FLOOR_Y[0]) * botas.stairProgress;
+          }
+          return;
+        }
+
+        if (botas.floor !== botas.wantFloor) {
+          const entry = botas.floor === 0 ? STAIR_BASE_X : STAIR_TOP_X;
+          const dx = entry - botas.x;
+          if (Math.abs(dx) > 3) {
+            botas.x += Math.sign(dx) * 0.95;
+            botas.dir = Math.sign(dx);
+          } else {
+            botas.x = entry;
+            botas.onStairs = true;
+            botas.stairProgress = botas.floor === 0 ? 0 : 1;
+          }
+          return;
+        }
+
+        const dx = botas.targetX - botas.x;
+        if (Math.abs(dx) > 2.5) {
+          botas.x += Math.sign(dx) * 0.9;
+          botas.dir = Math.sign(dx);
+        } else {
+          botas.waitTimer = 110 + Math.floor(Math.random() * 140);
+          if (Math.random() < 0.28) {
+            botas.wantFloor = botas.floor === 0 ? 1 : 0;
+          }
+          const f = botas.wantFloor;
+          botas.targetX = FLOOR_MIN_X[f] + 20 + Math.random() * (FLOOR_MAX_X[f] - FLOOR_MIN_X[f] - 40);
+        }
+      }
+
+      // -----------------------------------------------------------------------
+      // DIBUJO DE LA CASA EN CORTE TRANSVERSAL 2D
+      // -----------------------------------------------------------------------
+      function drawRoundedRect(x, y, w, h, r) {
+        const radius = Math.min(r, w / 2, h / 2);
+        ctx.beginPath();
+        ctx.moveTo(x + radius, y);
+        ctx.lineTo(x + w - radius, y);
+        ctx.quadraticCurveTo(x + w, y, x + w, y + radius);
+        ctx.lineTo(x + w, y + h - radius);
+        ctx.quadraticCurveTo(x + w, y + h, x + w - radius, y + h);
+        ctx.lineTo(x + radius, y + h);
+        ctx.quadraticCurveTo(x, y + h, x, y + h - radius);
+        ctx.lineTo(x, y + radius);
+        ctx.quadraticCurveTo(x, y, x + radius, y);
+        ctx.closePath();
+      }
+
+      function drawHouseScene() {
+        // 1. Cielo romántico de atardecer / noche suave
+        const skyGrad = ctx.createLinearGradient(0, 0, 0, LOGICAL_H);
+        skyGrad.addColorStop(0, "#332645");
+        skyGrad.addColorStop(0.5, "#60446B");
+        skyGrad.addColorStop(0.84, "#C5899B");
+        skyGrad.addColorStop(1, "#E8C3B9");
+        ctx.fillStyle = skyGrad;
+        ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+        // Estrellas suaves
+        for (const s of skyStars) {
+          const twinkle = 0.45 + 0.55 * Math.sin(gameTime * 0.04 + s.phase);
+          ctx.fillStyle = `rgba(255, 245, 224, ${twinkle})`;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.size, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Luna creciente delicada sobre el balcón
+        ctx.fillStyle = "#FBE9C6";
+        ctx.beginPath();
+        ctx.arc(688, 72, 18, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = "#453257";
+        ctx.beginPath();
+        ctx.arc(695, 67, 15, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Jardín inferior
+        ctx.fillStyle = "#4A6656";
+        ctx.fillRect(0, 464, LOGICAL_W, 56);
+        ctx.fillStyle = "#5D7D6A";
+        ctx.fillRect(0, 464, LOGICAL_W, 8);
+
+        // 2. Estructura exterior de la casa + Tejado
+        // Techo triangular suave cubriendo Cuarto + Laboratorio (x: 16..592)
+        ctx.fillStyle = "#7D4858";
+        ctx.beginPath();
+        ctx.moveTo(12, 138);
+        ctx.lineTo(304, 52);
+        ctx.lineTo(598, 138);
+        ctx.closePath();
+        ctx.fill();
+        ctx.strokeStyle = "#5C313F";
+        ctx.lineWidth = 3;
+        ctx.stroke();
+
+        // Chimenea acogedora
+        ctx.fillStyle = "#9D6673";
+        ctx.fillRect(104, 62, 28, 44);
+        ctx.fillStyle = "#7D4858";
+        ctx.fillRect(100, 58, 36, 8);
+
+        // Paredes de las habitaciones
+        // Cuarto (Upper Left: 28..264, y:138..298)
+        ctx.fillStyle = "#F8ECEE";
+        ctx.fillRect(28, 138, 236, 160);
+
+        // Laboratorio de Gaby (Upper Middle/Right: 264..584, y:138..298)
+        ctx.fillStyle = "#EFEAF7";
+        ctx.fillRect(264, 138, 320, 160);
+
+        // Cocina (Lower Left: 28..230, y:298..458)
+        ctx.fillStyle = "#FDF4EC";
+        ctx.fillRect(28, 298, 202, 160);
+
+        // Pasillo / Escalera (230..320) + Sala (320..616)
+        ctx.fillStyle = "#FAF0EB";
+        ctx.fillRect(230, 298, 386, 160);
+
+        // Suelos de madera cálida y vigas divisorias
+        ctx.fillStyle = "#A3745B";
+        ctx.fillRect(24, 294, 564, 10); // Entrepiso
+        ctx.fillRect(584, 294, 146, 10); // Piso del balcón
+        ctx.fillRect(24, 456, 596, 12); // Base planta baja
+
+        // Paredes divisorias
+        ctx.fillStyle = "#8C5D49";
+        ctx.fillRect(24, 136, 8, 332);  // Pared izquierda
+        ctx.fillRect(260, 138, 6, 156); // Entre cuarto y lab (con vano de puerta)
+        ctx.fillStyle = "#EFEAF7";
+        ctx.fillRect(260, 224, 6, 70);  // Puerta abierta arriba
+        ctx.fillStyle = "#8C5D49";
+        ctx.fillRect(580, 138, 6, 156); // Cristalera hacia balcón
+        ctx.fillStyle = "rgba(218, 236, 250, 0.45)";
+        ctx.fillRect(580, 204, 6, 90);  // Puerta abierta al balcón
+        ctx.fillStyle = "#8C5D49";
+        ctx.fillRect(612, 298, 8, 170); // Pared derecha planta baja
+
+        // Etiquetas sutiles de habitaciones
+        ctx.font = "600 10px 'DM Sans', sans-serif";
+        ctx.fillStyle = "rgba(95, 77, 87, 0.7)";
+        ctx.textAlign = "left";
+        ctx.fillText("CUARTO", 42, 156);
+        ctx.fillText("LABORATORIO DE GABY", 280, 156);
+        ctx.fillText("BALCÓN", 600, 156);
+        ctx.fillText("COCINA", 42, 318);
+        ctx.fillText("SALA", 336, 318);
+
+        // 3. MUEBLES Y OBJETOS DE CADA HABITACIÓN
+        // --- CUARTO ---
+        // Ventana (objeto: ventana)
+        ctx.fillStyle = "#3E3258";
+        ctx.fillRect(54, 174, 44, 54);
+        ctx.fillStyle = "#FBE9C6";
+        ctx.beginPath();
+        ctx.arc(69, 191, 4.5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = "#B88B72";
+        ctx.lineWidth = 3;
+        ctx.strokeRect(54, 174, 44, 54);
+        ctx.beginPath();
+        ctx.moveTo(76, 174);
+        ctx.lineTo(76, 228);
+        ctx.moveTo(54, 201);
+        ctx.lineTo(98, 201);
+        ctx.stroke();
+        // Cortinas suaves
+        ctx.fillStyle = "#DFB3BF";
+        ctx.fillRect(48, 172, 9, 60);
+        ctx.fillRect(95, 172, 9, 60);
+
+        // Foto en la pared (objeto: foto)
+        ctx.fillStyle = "#C9A56C";
+        ctx.fillRect(122, 180, 36, 28);
+        ctx.fillStyle = "#F7DFE5";
+        ctx.fillRect(126, 184, 28, 20);
+        ctx.fillStyle = "#C77688";
+        ctx.beginPath();
+        ctx.arc(136, 194, 4, 0, Math.PI * 2);
+        ctx.arc(144, 194, 4, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Cama acogedora en el cuarto (objeto: cama)
+        ctx.fillStyle = "#9E7058";
+        ctx.fillRect(166, 258, 84, 36);
+        ctx.fillRect(240, 240, 10, 54);
+        ctx.fillStyle = "#FFFDFB";
+        ctx.fillRect(170, 256, 72, 16);
+        ctx.fillStyle = "#DC94A4";
+        ctx.fillRect(170, 266, 54, 18);
+        ctx.fillStyle = "#F6E7EC";
+        ctx.fillRect(222, 252, 16, 12);
+
+        // --- LABORATORIO DE GABY ---
+        // Estante superior con frascos químicos
+        ctx.fillStyle = "#A3745B";
+        ctx.fillRect(324, 178, 100, 6);
+        const bottleColors = ["#C77688", "#9D8AC7", "#B89258", "#7FB4A9"];
+        bottleColors.forEach((col, i) => {
+          ctx.fillStyle = col;
+          ctx.fillRect(334 + i * 22, 162, 10, 16);
+          ctx.fillStyle = "#6E5A63";
+          ctx.fillRect(336 + i * 22, 158, 6, 4);
+        });
+
+        // Tabla periódica en la pared (objeto: tabla)
+        ctx.fillStyle = "#FFFFFF";
+        ctx.fillRect(426, 172, 58, 40);
+        ctx.strokeStyle = "#B89258";
+        ctx.lineWidth = 2;
+        ctx.strokeRect(426, 172, 58, 40);
+        const tilePalette = ["#E89CAE", "#B3A2D8", "#E6C285", "#96C7BC"];
+        for (let r = 0; r < 3; r++) {
+          for (let c = 0; c < 6; c++) {
+            if (r === 0 && c > 0 && c < 5) continue;
+            ctx.fillStyle = tilePalette[(r + c) % tilePalette.length];
+            ctx.fillRect(431 + c * 8, 178 + r * 9, 6, 7);
+          }
+        }
+
+        // Mesa larga del laboratorio
+        ctx.fillStyle = "#DFD6EB";
+        ctx.fillRect(330, 254, 232, 8);
+        ctx.fillStyle = "#8C6D88";
+        ctx.fillRect(338, 262, 8, 32);
+        ctx.fillRect(546, 262, 8, 32);
+
+        // Matraz Erlenmeyer brillante (objeto: matraz)
+        ctx.fillStyle = "#E89CAE";
+        ctx.beginPath();
+        ctx.moveTo(371, 240);
+        ctx.lineTo(385, 240);
+        ctx.lineTo(391, 254);
+        ctx.lineTo(365, 254);
+        ctx.closePath();
+        ctx.fill();
+        ctx.strokeStyle = "#5F4D57";
+        ctx.lineWidth = 1.8;
+        ctx.beginPath();
+        ctx.moveTo(374, 224);
+        ctx.lineTo(382, 224);
+        ctx.moveTo(375, 224);
+        ctx.lineTo(375, 234);
+        ctx.lineTo(365, 254);
+        ctx.lineTo(391, 254);
+        ctx.lineTo(381, 234);
+        ctx.lineTo(381, 224);
+        ctx.stroke();
+
+        // Microscopio (objeto: microscopio)
+        ctx.fillStyle = "#5B4E63";
+        ctx.fillRect(522, 249, 24, 5);
+        ctx.fillRect(538, 232, 5, 18);
+        ctx.save();
+        ctx.translate(534, 234);
+        ctx.rotate(-0.4);
+        ctx.fillStyle = "#B89258";
+        ctx.fillRect(-3, -12, 6, 18);
+        ctx.restore();
+        ctx.fillStyle = "#3E3245";
+        ctx.fillRect(524, 242, 14, 3);
+
+        // --- BALCÓN CON JARDÍN ---
+        // Barandal de hierro forjado
+        ctx.strokeStyle = "#483A4E";
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(586, 248);
+        ctx.lineTo(726, 248);
+        for (let bx = 594; bx <= 724; bx += 16) {
+          ctx.moveTo(bx, 248);
+          ctx.lineTo(bx, 294);
+        }
+        ctx.stroke();
+
+        // Maceta con flores (objeto: flores)
+        ctx.fillStyle = "#BA7562";
+        ctx.fillRect(616, 272, 32, 22);
+        ctx.fillStyle = "#5F8F6B";
+        ctx.beginPath();
+        ctx.arc(624, 266, 8, 0, Math.PI * 2);
+        ctx.arc(633, 262, 9, 0, Math.PI * 2);
+        ctx.arc(642, 266, 8, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = "#E893A8";
+        ctx.beginPath();
+        ctx.arc(624, 262, 4, 0, Math.PI * 2);
+        ctx.arc(634, 257, 4.5, 0, Math.PI * 2);
+        ctx.arc(643, 263, 4, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Estrellas interactivas sobre el balcón (objeto: estrellas)
+        const starPulse = 0.75 + 0.25 * Math.sin(gameTime * 0.08);
+        ctx.fillStyle = `rgba(255, 235, 175, ${starPulse})`;
+        ctx.beginPath();
+        ctx.arc(690, 176, 5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = `rgba(255, 235, 175, ${starPulse * 0.7})`;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(690, 165); ctx.lineTo(690, 187);
+        ctx.moveTo(679, 176); ctx.lineTo(701, 176);
+        ctx.stroke();
+
+        // --- COCINA ---
+        // Alacena superior
+        ctx.fillStyle = "#DEC2AF";
+        ctx.fillRect(54, 334, 96, 32);
+        ctx.strokeStyle = "#B8957E";
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(54, 334, 48, 32);
+        ctx.strokeRect(102, 334, 48, 32);
+
+        // Mostrador y estufa (objeto: cocina)
+        ctx.fillStyle = "#E7D3C5";
+        ctx.fillRect(46, 408, 152, 48);
+        ctx.fillStyle = "#A3745B";
+        ctx.fillRect(44, 404, 156, 7);
+        // Olla cálida con vapor
+        ctx.fillStyle = "#C77688";
+        ctx.fillRect(108, 388, 28, 16);
+        ctx.fillStyle = "#8A7580";
+        ctx.fillRect(114, 384, 16, 4);
+        const steam = Math.sin(gameTime * 0.08) * 3;
+        ctx.strokeStyle = "rgba(255,255,255,0.65)";
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(116, 380);
+        ctx.quadraticCurveTo(113 + steam, 372, 118, 366);
+        ctx.moveTo(126, 380);
+        ctx.quadraticCurveTo(129 - steam, 372, 124, 366);
+        ctx.stroke();
+
+        // --- ESCALERAS ---
+        ctx.fillStyle = "#A3745B";
+        const steps = 8;
+        for (let s = 0; s < steps; s++) {
+          const sx = STAIR_BASE_X + ((STAIR_TOP_X - STAIR_BASE_X) * s) / steps;
+          const sy = FLOOR_Y[0] - ((FLOOR_Y[0] - FLOOR_Y[1]) * (s + 1)) / steps;
+          ctx.fillRect(sx - 8, sy, 22, 8);
+        }
+        ctx.strokeStyle = "#8C5D49";
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(STAIR_BASE_X - 4, FLOOR_Y[0] - 22);
+        ctx.lineTo(STAIR_TOP_X - 4, FLOOR_Y[1] - 22);
+        ctx.stroke();
+
+        // --- SALA ---
+        // Alfombra suave
+        ctx.fillStyle = "#E7C6CF";
+        ctx.fillRect(364, 450, 198, 6);
+
+        // Mesa con tocadiscos (objeto: tocadiscos)
+        ctx.fillStyle = "#9E7058";
+        ctx.fillRect(370, 418, 44, 38);
+        ctx.fillStyle = "#C79B74";
+        ctx.fillRect(376, 406, 32, 12);
+        ctx.fillStyle = "#2E232B";
+        ctx.beginPath();
+        ctx.ellipse(392, 405, 11, 4, 0, 0, Math.PI * 2);
+        ctx.fill();
+        // Lámpara cálida de sala
+        ctx.fillStyle = "#B89258";
+        ctx.fillRect(344, 396, 4, 60);
+        ctx.fillStyle = "#F7DDA4";
+        ctx.beginPath();
+        ctx.moveTo(334, 396);
+        ctx.lineTo(358, 396);
+        ctx.lineTo(352, 378);
+        ctx.lineTo(340, 378);
+        ctx.closePath();
+        ctx.fill();
+
+        // Sofá acolchado (objeto: sofa)
+        ctx.fillStyle = "#D48B9B";
+        drawRoundedRect(466, 412, 98, 34, 8);
+        ctx.fill();
+        ctx.fillStyle = "#BF7486";
+        drawRoundedRect(462, 424, 14, 24, 5);
+        ctx.fill();
+        drawRoundedRect(554, 424, 14, 24, 5);
+        ctx.fill();
+        // Cojines
+        ctx.fillStyle = "#EFE6F7";
+        drawRoundedRect(480, 416, 18, 16, 4);
+        ctx.fill();
+        ctx.fillStyle = "#FBE9D7";
+        drawRoundedRect(532, 416, 18, 16, 4);
+        ctx.fill();
+        // Patitas del sofá
+        ctx.fillStyle = "#7D523E";
+        ctx.fillRect(472, 446, 6, 10);
+        ctx.fillRect(552, 446, 6, 10);
+
+        // Farolillo exterior junto a la puerta derecha
+        ctx.fillStyle = "#483A4E";
+        ctx.fillRect(654, 412, 4, 52);
+        ctx.fillStyle = "#FCE3A6";
+        ctx.beginPath();
+        ctx.arc(656, 408, 7, 0, Math.PI * 2);
+        ctx.fill();
+
+        // 4. INDICADORES DE OBJETOS COLECCIONABLES
+        for (const obj of collectibles) {
+          const bob = Math.sin(gameTime * 0.08 + obj.x) * 3.5;
+          const indY = obj.y - 34 + bob;
+          if (!obj.found) {
+            ctx.fillStyle = "rgba(255, 243, 214, 0.92)";
+            ctx.beginPath();
+            ctx.arc(obj.x, indY, 8.5, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.strokeStyle = "#C77688";
+            ctx.lineWidth = 1.6;
+            ctx.stroke();
+
+            ctx.fillStyle = "#C77688";
+            ctx.beginPath();
+            ctx.arc(obj.x, indY, 3, 0, Math.PI * 2);
+            ctx.fill();
+          } else {
+            // Pequeño corazón suave cuando ya fue recolectado
+            ctx.fillStyle = "rgba(199, 118, 136, 0.72)";
+            ctx.beginPath();
+            ctx.arc(obj.x - 2.3, indY - 1, 2.8, 0, Math.PI * 2);
+            ctx.arc(obj.x + 2.3, indY - 1, 2.8, 0, Math.PI * 2);
+            ctx.lineTo(obj.x, indY + 4);
+            ctx.closePath();
+            ctx.fill();
+          }
+        }
+
+        // 5. DIBUJAR A BOTAS (EL GATO)
+        drawBotas();
+
+        // 6. DIBUJAR PERSONAJES (primero el seguidor, luego el activo)
+        const followerKey = activeCharKey === "gaby" ? "yo" : "gaby";
+        drawPerson(chars[followerKey], false);
+        drawPerson(chars[activeCharKey], true);
+
+        // Animación de abrazo / corazón al juntarse
+        if (hugBubbleTimer > 0) {
+          const hx = (chars.gaby.x + chars.yo.x) / 2;
+          const hy = Math.min(chars.gaby.y, chars.yo.y) - 58 - Math.sin(hugBubbleTimer * 0.08) * 3;
+          ctx.save();
+          ctx.globalAlpha = Math.min(1, hugBubbleTimer / 25);
+          ctx.fillStyle = "rgba(255, 251, 249, 0.95)";
+          drawRoundedRect(hx - 18, hy - 14, 36, 26, 12);
+          ctx.fill();
+          ctx.strokeStyle = "#C77688";
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+
+          ctx.fillStyle = "#C77688";
+          ctx.beginPath();
+          ctx.arc(hx - 3.5, hy - 2, 4.2, 0, Math.PI * 2);
+          ctx.arc(hx + 3.5, hy - 2, 4.2, 0, Math.PI * 2);
+          ctx.lineTo(hx, hy + 6);
+          ctx.closePath();
+          ctx.fill();
+          ctx.restore();
+        }
+
+        // 7. EFECTOS FLOTANTES (corazones y notas)
+        for (let i = floatingEffects.length - 1; i >= 0; i--) {
+          const ef = floatingEffects[i];
+          ef.x += ef.vx;
+          ef.y += ef.vy;
+          ef.life -= 0.016;
+          if (ef.life <= 0) {
+            floatingEffects.splice(i, 1);
+            continue;
+          }
+          ctx.save();
+          ctx.globalAlpha = ef.life;
+          if (ef.type === "heart") {
+            ctx.fillStyle = "#D46E84";
+            ctx.beginPath();
+            ctx.arc(ef.x - 2.5, ef.y, 3, 0, Math.PI * 2);
+            ctx.arc(ef.x + 2.5, ef.y, 3, 0, Math.PI * 2);
+            ctx.lineTo(ef.x, ef.y + 6);
+            ctx.closePath();
+            ctx.fill();
+          } else {
+            ctx.fillStyle = "#8472A6";
+            ctx.beginPath();
+            ctx.arc(ef.x, ef.y, 3, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillRect(ef.x + 2, ef.y - 9, 1.8, 9);
+            ctx.fillRect(ef.x + 2, ef.y - 9, 5, 2.5);
+          }
+          ctx.restore();
+        }
+
+        // 8. PROMPT DE INTERACCIÓN SOBRE EL OBJETO CERCANO
+        const near = getNearestInteractable();
+        if (near) {
+          btnInteract.disabled = false;
+          btnInteract.classList.add("is-ready");
+          btnInteractLabel.textContent = near.label;
+
+          const active = chars[activeCharKey];
+          ctx.save();
+          ctx.font = "600 11px 'DM Sans', sans-serif";
+          const txt = near.type === "cat" ? "Acariciar" : "Explorar";
+          const tw = ctx.measureText(txt).width + 18;
+          const px = Math.max(40, Math.min(LOGICAL_W - 40, active.x));
+          const py = active.y - 68;
+          ctx.fillStyle = "rgba(50, 36, 45, 0.88)";
+          drawRoundedRect(px - tw / 2, py - 12, tw, 22, 11);
+          ctx.fill();
+          ctx.fillStyle = "#FFFDFB";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(txt, px, py - 1);
+          ctx.restore();
+        } else {
+          btnInteract.disabled = true;
+          btnInteract.classList.remove("is-ready");
+          btnInteractLabel.textContent = "Explorar";
+        }
+      }
+
+      function drawBotas() {
+        const px = botas.x;
+        const py = botas.y;
+        const stretching = botas.stretchTimer > 0;
+        const bob = stretching ? 0 : Math.abs(Math.sin(gameTime * 0.14)) * (botas.waitTimer > 0 ? 0 : 1.5);
+
+        ctx.save();
+        ctx.translate(px, py - bob);
+        ctx.scale(botas.dir, 1);
+
+        // Sombra suave
+        ctx.fillStyle = "rgba(50, 36, 45, 0.16)";
+        ctx.beginPath();
+        ctx.ellipse(0, 0, 13, 3.5, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        const coat = cfg.juego.apariencia.gatoPrincipal;
+        const belly = cfg.juego.apariencia.gatoManchas;
+
+        // Cola ondulante
+        const tailWag = Math.sin(gameTime * 0.12) * 4;
+        ctx.strokeStyle = coat;
+        ctx.lineWidth = 3.5;
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(-10, -8);
+        ctx.quadraticCurveTo(-18, -16 + tailWag, -14, -22 + tailWag * 0.5);
+        ctx.stroke();
+
+        // Cuerpo (estirándose si fue acariciado)
+        ctx.fillStyle = coat;
+        drawRoundedRect(-11, stretching ? -12 : -15, stretching ? 24 : 20, stretching ? 10 : 12, 5);
+        ctx.fill();
+        ctx.fillStyle = belly;
+        ctx.beginPath();
+        ctx.ellipse(2, -6, 6, 3.5, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Patitas con sus botitas blancas (Botas)
+        ctx.fillStyle = belly;
+        ctx.fillRect(-8, -5, 4.5, 5);
+        ctx.fillRect(5, -5, 4.5, 5);
+
+        // Cabeza
+        ctx.fillStyle = coat;
+        ctx.beginPath();
+        ctx.arc(8, -17, 7.5, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Orejas
+        ctx.beginPath();
+        ctx.moveTo(3, -22); ctx.lineTo(5, -29); ctx.lineTo(9, -23);
+        ctx.moveTo(9, -23); ctx.lineTo(13, -29); ctx.lineTo(14, -21);
+        ctx.fill();
+
+        // Ojitos tiernos (cerrados felices si se estira)
+        ctx.strokeStyle = "#32242D";
+        ctx.fillStyle = "#32242D";
+        ctx.lineWidth = 1.4;
+        if (stretching) {
+          ctx.beginPath();
+          ctx.arc(10, -17, 2.2, 0, Math.PI, true);
+          ctx.stroke();
+        } else {
+          ctx.beginPath();
+          ctx.arc(10.5, -17.5, 1.3, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        // Naricita rosa
+        ctx.fillStyle = "#E08D9F";
+        ctx.beginPath();
+        ctx.arc(14, -15.5, 1.3, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.restore();
+      }
+
+      function drawPerson(char, isActive) {
+        const x = char.x;
+        const y = char.y;
+        const isGaby = char.id === "gaby";
+        const hair = isGaby ? cfg.juego.apariencia.gabyPelo : cfg.juego.apariencia.yoPelo;
+        const outfit = isGaby ? cfg.juego.apariencia.gabyRopa : cfg.juego.apariencia.yoRopa;
+        const skin = isGaby ? cfg.juego.apariencia.gabyPiel : cfg.juego.apariencia.yoPiel;
+
+        const step = char.moving ? Math.sin(char.walkPhase) * 3.5 : 0;
+        const bob = char.moving ? Math.abs(Math.sin(char.walkPhase)) * 1.8 : Math.sin(gameTime * 0.06) * 0.6;
+
+        ctx.save();
+        ctx.translate(x, y - bob);
+
+        // Sombra
+        ctx.fillStyle = "rgba(50, 36, 45, 0.18)";
+        ctx.beginPath();
+        ctx.ellipse(0, bob, 11, 3.5, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Piernas
+        ctx.fillStyle = "#483B4A";
+        ctx.fillRect(-5, -12 + Math.max(0, step), 4, 12);
+        ctx.fillRect(1, -12 + Math.max(0, -step), 4, 12);
+
+        // Cuerpo / Suéter
+        ctx.fillStyle = outfit;
+        drawRoundedRect(-8, -28, 16, 17, 5);
+        ctx.fill();
+
+        // Detalle de batita/cuello sutil para Gaby
+        if (isGaby) {
+          ctx.fillStyle = "#FFF9FA";
+          ctx.fillRect(-3, -28, 6, 14);
+        }
+
+        // Brazos
+        ctx.fillStyle = outfit;
+        ctx.fillRect(-11, -26 - step * 0.4, 3.5, 11);
+        ctx.fillRect(7.5, -26 + step * 0.4, 3.5, 11);
+
+        // Cabeza
+        ctx.fillStyle = skin;
+        ctx.beginPath();
+        ctx.arc(0, -35, 8.5, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Cabello
+        ctx.fillStyle = hair;
+        if (isGaby) {
+          // Cabello largo bonito
+          drawRoundedRect(-10, -44, 20, 12, 6);
+          ctx.fill();
+          ctx.fillRect(-10, -37, 4, 15);
+          ctx.fillRect(6, -37, 4, 15);
+          // Pequeño broche dorado
+          ctx.fillStyle = "#E6C285";
+          ctx.beginPath();
+          ctx.arc(5 * char.dir, -39, 1.8, 0, Math.PI * 2);
+          ctx.fill();
+        } else {
+          drawRoundedRect(-9, -44, 18, 9, 5);
+          ctx.fill();
+        }
+
+        // Ojos y mejillas suaves
+        const eyeOffset = char.dir * 2.2;
+        ctx.fillStyle = "#32242D";
+        ctx.beginPath();
+        ctx.arc(-2.5 + eyeOffset, -34.5, 1.2, 0, Math.PI * 2);
+        ctx.arc(2.5 + eyeOffset, -34.5, 1.2, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = "rgba(219, 125, 144, 0.55)";
+        ctx.beginPath();
+        ctx.arc(-4.5 + eyeOffset, -32.2, 1.7, 0, Math.PI * 2);
+        ctx.arc(4.5 + eyeOffset, -32.2, 1.7, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Indicador sutil del personaje activo
+        if (isActive) {
+          ctx.fillStyle = "#E6C285";
+          ctx.beginPath();
+          ctx.moveTo(0, -48);
+          ctx.lineTo(-4, -54);
+          ctx.lineTo(4, -54);
+          ctx.closePath();
+          ctx.fill();
+        }
+
+        ctx.restore();
+      }
+
+      function gameLoop() {
+        gameTime++;
+        if (isStoryOpened) {
+          updateActiveCharacter();
+          updateFollower();
+          updateBotas();
+        }
+        drawHouseScene();
+        requestAnimationFrame(gameLoop);
+      }
+      gameLoop();
+
+      // -----------------------------------------------------------------------
+      // 5. CONFETI SUAVE / ESTRELLAS / BURBUJAS EN EL CIERRE
+      // -----------------------------------------------------------------------
+      const closingCanvas = document.getElementById("closing-canvas");
+      const cCtx = closingCanvas.getContext("2d");
+      let closingParticles = [];
+
+      function resizeClosingCanvas() {
+        const sec = document.getElementById("cierre-section");
+        closingCanvas.width = sec.clientWidth;
+        closingCanvas.height = sec.clientHeight;
+      }
+
+      function initClosingParticles() {
+        resizeClosingCanvas();
+        closingParticles = Array.from({ length: 32 }, (_, i) => ({
+          x: Math.random() * closingCanvas.width,
+          y: Math.random() * closingCanvas.height,
+          r: 3 + Math.random() * 4.5,
+          vy: -(0.25 + Math.random() * 0.45),
+          vx: (Math.random() - 0.5) * 0.3,
+          color: ["#E4A5B5", "#C8B8E6", "#DFC38C", "#F3D3DB"][i % 4],
+          kind: i % 3 === 0 ? "star" : i % 2 === 0 ? "confetti" : "bubble",
+          rot: Math.random() * Math.PI * 2
+        }));
+      }
+
+      function renderClosingParticles() {
+        cCtx.clearRect(0, 0, closingCanvas.width, closingCanvas.height);
+        for (const p of closingParticles) {
+          if (!prefersReducedMotion) {
+            p.y += p.vy;
+            p.x += p.vx;
+            p.rot += 0.015;
+            if (p.y < -15) {
+              p.y = closingCanvas.height + 15;
+              p.x = Math.random() * closingCanvas.width;
+            }
+          }
+          cCtx.save();
+          cCtx.translate(p.x, p.y);
+          cCtx.rotate(p.rot);
+          cCtx.globalAlpha = 0.65;
+          if (p.kind === "confetti") {
+            cCtx.fillStyle = p.color;
+            cCtx.fillRect(-p.r, -p.r * 0.45, p.r * 2, p.r * 0.9);
+          } else if (p.kind === "star") {
+            cCtx.fillStyle = "#D7B472";
+            cCtx.beginPath();
+            cCtx.arc(0, 0, p.r * 0.55, 0, Math.PI * 2);
+            cCtx.fill();
+          } else {
+            cCtx.strokeStyle = p.color;
+            cCtx.lineWidth = 1.3;
+            cCtx.beginPath();
+            cCtx.arc(0, 0, p.r, 0, Math.PI * 2);
+            cCtx.stroke();
+          }
+          cCtx.restore();
+        }
+        if (!prefersReducedMotion) {
+          requestAnimationFrame(renderClosingParticles);
+        }
+      }
+
+      window.addEventListener("resize", resizeClosingCanvas);
+      initClosingParticles();
+      renderClosingParticles();
+    })();
+  </script>
+</body>
+</html>
